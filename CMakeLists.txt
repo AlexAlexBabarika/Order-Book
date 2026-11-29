@@ -72,7 +72,7 @@ add_executable(lob_app app/main.cpp)
 target_link_libraries(lob_app PRIVATE lob_feed)
 
 add_executable(lob_tests tests/order_book_test.cpp tests/ladder_test.cpp tests/workload_test.cpp
-  tests/feed_test.cpp)
+  tests/feed_test.cpp tests/differential_test.cpp)
 target_link_libraries(lob_tests PRIVATE lob_workload lob_feed GTest::gtest_main)
 
 include(GoogleTest)

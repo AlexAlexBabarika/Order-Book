@@ -10,9 +10,9 @@ about 10.9 ns on average (Apple M2 Pro).
 - Time in force: GTC, Day, IOC and FOK.
 - `submit()` matches an order, then rests what's left if its type and time in force allow it.
   Fills are reported through a callback the caller passes in.
-- `cancel()`, and `modify()`. A smaller quantity at the same price keeps the order's place in
-  its queue. Any other change is a cancel and replace under the same id, and it trades if the
-  new price crosses.
+- `cancel()`, and `modify()`. At the same price, a quantity no larger than what's left keeps
+  the order's place in its queue. Any other change is a cancel and replace under the same id,
+  and it trades if the new price crosses.
 - `end_session()` removes Day orders.
 - `move_band()` moves the accepted price range while orders rest.
 - Queries: `best_bid()`, `best_ask()`, `spread()`, `size()`, `contains()`, `level_qty()` and
@@ -44,6 +44,16 @@ book.cancel(ask.id);
 
 A separate test executable replaces the global `operator new` and checks that replaying a
 workload after warm-up, and moving the band, allocate nothing.
+
+A differential test drives the book and a reference book with the same random messages, 200
+seeds of 10,000, and checks after every message that the two agree on the result, the id, the
+fills in order, and every level's quantity and queue. The reference (`tests/RefBook.h`) keeps
+its resting orders in one vector in arrival order and scans it for every query, so it's slow
+but easy to check by eye. Each seed picks a small book, 1 to 128 orders in a band 1 to 300
+ticks wide, so books fill, orders cross, and freed slots come back under new ids. Five bugs put
+back into the book by hand each failed it within the first seed, two of them ones no behaviour
+test caught: `move_band` shifting the cached best price the wrong way, and `end_session`
+skipping the last slot.
 
 ## Limitations
 
@@ -81,7 +91,8 @@ CMake options:
 ```
 include/lob/   public headers: OrderBook, CoreTypes, Pool, PriceArray, PriceLadder
 src/           OrderBook.cpp and helpers
-tests/         behaviour tests, typed tests over both price structures, allocation tests
+tests/         behaviour tests, typed tests over both price structures, allocation tests,
+               a differential test against a reference book
 bench/         workload generator and the replay benchmark
 feed/          LOBSTER file reader, a book built from a feed, and a checker
 app/           lob_app, which replays a LOBSTER file
