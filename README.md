@@ -197,3 +197,20 @@ Notes:
   branches per message, about 6.3 ns each. Two thirds are the benchmark's own switch on
   message type. Most of the book's share comes from whether an order takes and whether a
   fill empties the maker, which are random in this workload.
+
+## Related work
+
+Paul Bilokon and Burak Gunduz, [C++ Design Patterns for Low-latency Applications Including
+High-frequency Trading](https://arxiv.org/abs/2309.04259) (2023), benchmarks low-latency
+techniques one at a time. Set against this book:
+
+- Inlining and compile-time dispatch are already used: `match` and `take_off_book` are forced
+  inline (step 15), thin LTO does the rest (step 16), and the fill callback and price levels
+  are template parameters, with no `std::function` or virtual call.
+- Lock-free structures and floating-point tricks do not apply: the book runs on one thread and
+  prices and quantities are integers.
+- `constexpr` has nothing to act on: no value on the hot path is known at compile time.
+- Loop unrolling and SIMD do not fit the short, data-dependent loops here, and prefetching is
+  unlikely to help, since the counters at step 9 pointed at branches, not memory.
+- Cache warming is untested. `BM_Replay` runs messages back to back, so the cache never goes
+  cold; measuring it needs a workload with idle gaps.
