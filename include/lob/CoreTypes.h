@@ -70,8 +70,9 @@ struct Level {
 };
 static_assert(sizeof(Level) == 32);
 
-// Matching reads every field but side and tif on every fill. The node keeps no original
-// quantity, since nothing reads it
+// A fill reads remaining and generation; one that empties the maker also reads prev, next and
+// level. Matching never reads side or tif. The node keeps no original quantity, since nothing
+// used it
 struct OrderNode {
     Qty remaining;
     // Goes up by one each time the slot is taken or freed, so it's odd while the slot holds a

@@ -174,7 +174,7 @@ by about half a nanosecond between days, so the end-to-end ratio is approximate.
 | 15 | `7c62d0d` | `match` and `take_off_book` forced inline; `modify`'s no-trade path moved back to the `.cpp` | 12.4 ns | 42 ns | 0 |
 | 16 | `3c869d4` | Thin LTO in the release and profile presets | 10.9 ns | 42 ns | 0 |
 | 17 | `7477eff` | `move_band()`; nothing on the hot path changed | no change | 42 ns | 0 |
-| 18 | `6ec9c3a` | Order node 40 → 32 bytes: dropped `original`, which nothing read | 10.4 ns | 42 ns | 0 |
+| 18 | `6ec9c3a` | Order node 40 → 32 bytes: dropped `original`, which nothing used | 10.4 ns | 42 ns | 0 |
 
 Steps 4 and 5 were each measured against step 3 on a different day (step 3 ran 73.5 ns on
 one and 68.8 ns on the other), so compare them by their change against it: -48% and -25%. Step 10, a bitmap for finding the
@@ -190,22 +190,26 @@ Notes:
   top of removing `malloc`.
 - **Not every change helps.** Shrinking the order node from 48 to 40 bytes (step 7a) made no
   measurable difference.
-- **Node size counts most once the nodes outgrow L2.** Splitting the node into a 24-byte part
+- **Which layout wins depends on the book's size.** Splitting the node into a 24-byte part
   for matching and a second array for the rest (`8b09eb5` on `feat/hot-cold-split`, not merged,
-  raw results in its `results/`) was about 2% slower on `BM_Replay`'s 9,400 orders, which fit
-  in the 16 MB L2 either way. At a million orders it was 15% faster, but modifies, which read
-  the second array, got 20 ns slower. Step 18 dropped `original` instead, which nothing read,
-  for a 32-byte node in one array: 3.2% faster on `BM_Replay`, and 13%, 11% and 8% faster at
-  1, 1.5 and 3 million orders (`lob_depth_bench`), in every round.
+  raw results in its `results/`) was 1.4 to 1.6% slower on `BM_Replay`'s 9,400 orders in two
+  runs, and faster on deeper books: 5 to 15% at 1 and 1.5 million orders and 2.5 to 6% at
+  3 million. Modifies, which read the second array, got 20 to 26 ns slower. Step 18 dropped
+  `original` instead, which nothing used, for a 32-byte node in one array: 3.2% faster on
+  `BM_Replay`, and 13%, 11% and 8% faster at 1, 1.5 and 3 million orders (`lob_depth_bench`),
+  in every round. `BM_Replay`'s nodes fit in the 16 MB L2 at 40 or 32 bytes, so cache size
+  alone doesn't explain step 18's gain.
 - **The id index was the largest remaining cost.** A profile put the hash index at 31% of
   the loop, about 6.8 ns. Having the book assign ids removed it and saved 6.5 ns.
 - **Then branches, not memory.** CPU counters on step 9 showed the core waiting on
   mispredicted branches, not on memory. Order sides are random, so branching on side was
   mispredicted about half the time. Indexing by side saved 3.2 ns.
-- **Inlining is fragile.** The step 14 fix only touched `modify` (5% of messages) but cost
-  1.1 ns on every message: `match` gained a second caller and stopped being inlined into
-  `submit`. Step 15 restored it. Thin LTO then let the helpers in `OrderBook.cpp` inline into
-  the header templates, for another 1.7 ns. Full LTO was 0.5 to 1.2 ns slower than thin.
+- **Inlining is fragile.** The step 14 fix was for `modify` (5% of messages) but cost 1.1 ns a
+  message on average. `match` gained a second caller and stopped being inlined into `submit`,
+  and clang kept `take_off_book`, which the fix split out of `erase_order` for `modify` to
+  reuse, out of line, so `cancel` paid for extra register saves. Step 15 forced both inline and
+  won back 0.9 ns. Thin LTO then let the helpers in `OrderBook.cpp` inline into the header
+  templates, for another 1.7 ns. Full LTO was 0.5 to 1.2 ns slower than thin.
 - **What remains is mostly unavoidable.** At step 16 the replay averages 0.66 mispredicted
   branches per message, about 6.3 ns each. Two thirds are the benchmark's own switch on
   message type. Most of the book's share comes from whether an order takes and whether a
