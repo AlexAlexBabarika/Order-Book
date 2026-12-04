@@ -87,11 +87,15 @@ add_test(NAME NoAllocationAfterWarmUp COMMAND lob_no_alloc_test)
 add_executable(lob_bench bench/order_book_bench.cpp)
 target_link_libraries(lob_bench PRIVATE lob_workload benchmark::benchmark_main)
 
+# The replay on a book of any depth, for working sets bigger than the caches
+add_executable(lob_depth_bench bench/depth_bench.cpp)
+target_link_libraries(lob_depth_bench PRIVATE lob_workload)
+
 # With LTO, Apple's linker compiles the bitcode into temporary objects and deletes them after
 # the link, and their debug info goes with them, so dsymutil and atos can't see the book's
 # code. Keep them, one path per executable: ThinLTO writes a folder of objects there
 if(APPLE AND NOT LOB_LTO STREQUAL "OFF")
-  foreach(exe lob_app lob_tests lob_no_alloc_test lob_bench)
+  foreach(exe lob_app lob_tests lob_no_alloc_test lob_bench lob_depth_bench)
     target_link_options(${exe} PRIVATE
       "LINKER:-object_path_lto,${CMAKE_CURRENT_BINARY_DIR}/lto-${LOB_LTO}-${exe}")
   endforeach()

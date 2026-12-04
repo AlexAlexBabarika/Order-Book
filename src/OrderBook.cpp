@@ -86,11 +86,7 @@ OrderBook::Amended OrderBook::amend(const OrderId id, const Price newPrice, cons
 
 Order OrderBook::replacement(const Slot slot, const Price newPrice, const Qty newQty) const {
     const OrderNode& node = order_pool[slot];
-    return {.price = newPrice,
-            .original = node.original - node.remaining + newQty,
-            .remaining = newQty,
-            .side = node.side,
-            .tif = node.tif};
+    return {.price = newPrice, .original = newQty, .side = node.side, .tif = node.tif};
 }
 
 bool OrderBook::shrink_in_place(const Slot slot, const Price newPrice, const Qty newQty) {
@@ -100,7 +96,6 @@ bool OrderBook::shrink_in_place(const Slot slot, const Price newPrice, const Qty
         return false;
     }
     level.total -= node.remaining - newQty;
-    node.original -= node.remaining - newQty;
     node.remaining = newQty;
     return true;
 }
@@ -211,7 +206,6 @@ void OrderBook::close_slot(const Slot slot) {
 void OrderBook::rest(const Slot slot, const Order& order) {
     OrderNode& node = order_pool[slot];
     node.remaining = order.remaining;
-    node.original = order.original;
     node.side = order.side;
     node.tif = order.tif;
     link_back(level_for(order.side, order.price), slot);

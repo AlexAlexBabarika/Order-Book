@@ -123,7 +123,7 @@ class OrderBook {
     Amended amend(OrderId id, Price newPrice, Qty newQty);
     // Shrinks the order where it stands, if the change allows it
     bool shrink_in_place(Slot slot, Price newPrice, Qty newQty);
-    // The order as it stands after a modify. It keeps its side, its tif and what it filled
+    // The order as it stands after a modify. It keeps its side and its tif
     Order replacement(Slot slot, Price newPrice, Qty newQty) const;
     // The cancel and replace of a modify that crosses. Not inlined, since it's rare and holds
     // a copy of match()
@@ -233,7 +233,7 @@ Result OrderBook::modify(const OrderId id, const Price newPrice, const Qty newQt
     return amended.result;
 }
 
-// Like a new submit, but the order keeps its slot and id, and what it filled before
+// Like a new submit, but the order keeps its slot and id
 template <typename OnFill>
 void OrderBook::trade_amended(const Slot slot, const Price newPrice, const Qty newQty,
                               OnFill& on_fill) {

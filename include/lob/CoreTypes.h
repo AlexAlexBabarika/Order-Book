@@ -70,7 +70,8 @@ struct Level {
 };
 static_assert(sizeof(Level) == 32);
 
-// Matching reads the fields before original on every fill
+// Matching reads every field but side and tif on every fill. The node keeps no original
+// quantity, since nothing reads it
 struct OrderNode {
     Qty remaining;
     // Goes up by one each time the slot is taken or freed, so it's odd while the slot holds a
@@ -79,11 +80,10 @@ struct OrderNode {
     Slot prev = NIL;
     Slot next = NIL;  // also links the free list while the slot is free
     LevelSlot level = NIL;
-    Qty original;
     Side side;
     Tif tif;
 };
-static_assert(sizeof(OrderNode) == 40);
+static_assert(sizeof(OrderNode) == 32);
 
 std::string formatRawPrice(Price price);
 

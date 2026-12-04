@@ -2,7 +2,7 @@
 
 A single-threaded limit order book in C++20. Orders match by price-time priority, and nothing
 on the hot path allocates after construction. On the replay benchmark it handles a message in
-about 10.9 ns on average (Apple M2 Pro).
+about 10.4 ns on average (Apple M2 Pro).
 
 ## Features
 
@@ -37,7 +37,7 @@ book.cancel(ask.id);
 
 | Structure | What it is |
 |---|---|
-| Order pool | One array of 40-byte `OrderNode`s, sized at construction, with the free list threaded through the free nodes. It holds one slot more than the capacity, so a full book can still take an incoming order while it matches. |
+| Order pool | One array of 32-byte `OrderNode`s, sized at construction, with the free list threaded through the free nodes. It holds one slot more than the capacity, so a full book can still take an incoming order while it matches. |
 | Order ids | The book assigns ids: the node's slot in the low 32 bits and the slot's generation in the high 32. Finding an order needs no lookup table. The generation changes when an order leaves, so an old id stops matching once its slot is reused. |
 | Price levels | A level pool of 32-byte `Level`s, each a FIFO linked by 32-bit slot indices, with a running total quantity. |
 | Price index | One `PriceArray` per side with a slot for every tick in a fixed band, so finding, adding and removing a level is an array index. The best price is cached. Bids are keyed by `-price`, so both sides share one type and the book picks a side by index rather than by branch. |
@@ -123,7 +123,7 @@ no data is in the repo.
   `modify`, not `submit` or matching.
 - **The id index is back.** `FeedBook` maps the feed's order ids to the book's with
   `ankerl::unordered_dense`, reserved up front, so the replay still allocates nothing. The
-  18 ns includes it, so it isn't comparable with the 10.9 ns of the generated workload,
+  18 ns includes it, so it isn't comparable with the 10.4 ns of the generated workload,
   whose ids are the book's own.
 - **A message file only covers the levels its orderbook file shows.** Orders from before
   09:30 are never named, and a level that drops out of view changes with no event. The
@@ -148,6 +148,11 @@ with about 9,400 orders resting. `BM_Replay` gives the mean cost per message;
 the test machine, so the percentiles come in steps of that, and the mean is the more useful
 number.
 
+`lob_depth_bench <depth>` replays the same kind of stream on a book of any depth, for working
+sets bigger than the caches. Depth 10,000 is `BM_Replay`'s book. `bench/race_depth.sh` races
+builds of it against each other in alternating rounds, and `bench/race_summary.py` gives each
+build's change against the first one, round by round.
+
 ## Optimization history
 
 All rows are from the release preset on an Apple M2 Pro with Apple Clang. Each change was
@@ -169,6 +174,7 @@ by about half a nanosecond between days, so the end-to-end ratio is approximate.
 | 15 | `7c62d0d` | `match` and `take_off_book` forced inline; `modify`'s no-trade path moved back to the `.cpp` | 12.4 ns | 42 ns | 0 |
 | 16 | `3c869d4` | Thin LTO in the release and profile presets | 10.9 ns | 42 ns | 0 |
 | 17 | `7477eff` | `move_band()`; nothing on the hot path changed | no change | 42 ns | 0 |
+| 18 | — | Order node 40 → 32 bytes: dropped `original`, which nothing read | 10.4 ns | 42 ns | 0 |
 
 Steps 4 and 5 were each measured against step 3 on a different day (step 3 ran 73.5 ns on
 one and 68.8 ns on the other), so compare them by their change against it: -48% and -25%. Step 10, a bitmap for finding the
@@ -184,6 +190,13 @@ Notes:
   top of removing `malloc`.
 - **Not every change helps.** Shrinking the order node from 48 to 40 bytes (step 7a) made no
   measurable difference.
+- **Node size counts most once the nodes outgrow L2.** Splitting the node into a 24-byte part
+  for matching and a second array for the rest (not merged) was about 2% slower on
+  `BM_Replay`'s 9,400 orders, which fit in the 16 MB L2 either way. At a million orders it was
+  15% faster, but modifies, which read the second array, got 20 ns slower. Step 18 dropped
+  `original` instead, which nothing read, for a 32-byte node in one array: 3.2% faster on
+  `BM_Replay`, and 13%, 11% and 8% faster at 1, 1.5 and 3 million orders
+  (`lob_depth_bench`), in every round.
 - **The id index was the largest remaining cost.** A profile put the hash index at 31% of
   the loop, about 6.8 ns. Having the book assign ids removed it and saved 6.5 ns.
 - **Then branches, not memory.** CPU counters on step 9 showed the core waiting on

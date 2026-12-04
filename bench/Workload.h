@@ -25,6 +25,12 @@ struct Message {
 // order. Its ids are the ones that book hands out
 std::vector<Message> make_workload(std::size_t count, std::uint64_t seed);
 
+// The same generator for a book of another depth. Replay it on OrderBook(max_orders). The book
+// never holds more than target_depth orders, which has to be at least 1 and at most max_orders.
+// make_workload(count, seed) is this with TARGET_DEPTH and the default book
+std::vector<Message> make_workload(std::size_t count, std::uint64_t seed, std::size_t target_depth,
+                                   std::uint32_t max_orders);
+
 template <typename OnFill>
 void apply(OrderBook& book, const Message& msg, OnFill& on_fill) {
     switch (msg.type) {
