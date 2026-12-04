@@ -1,11 +1,13 @@
 # Hot/cold node layout: raw results
 
 The raw output behind the hot/cold split of the order node on this branch, recorded on
-3 December 2026. `LOB_LAYOUT=SPLIT` keeps the five fields a fill reads in a 24-byte node and
+3 December 2026. `LOB_LAYOUT=SPLIT` keeps the five fields matching reads in a 24-byte node and
 moves `original`, `side` and `tif` to a second array. `SPLIT_SIDE` keeps `side` in the node,
 which pads it to 32 bytes, so each order takes 48 bytes instead of 40. `FLAT` is the 40-byte
 node the book had. The layout wasn't merged: main dropped `original` instead, for a 32-byte
 node in one array (step 18 in main's README).
+
+The files in `rerun/` are a second run of the same scripts, at 20:06 to 20:11 GMT.
 
 ## Machine and builds
 

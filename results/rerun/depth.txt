@@ -1,0 +1,840 @@
+round=1 layout=FLAT depth=10000 resting=9566 rep=0 ns_per_msg=10.576
+round=1 layout=FLAT depth=10000 resting=9566 rep=1 ns_per_msg=10.780
+round=1 layout=FLAT depth=10000 resting=9566 rep=2 ns_per_msg=10.595
+round=1 layout=FLAT depth=10000 resting=9566 rep=3 ns_per_msg=11.114
+round=1 layout=FLAT depth=10000 resting=9566 rep=4 ns_per_msg=10.937
+round=1 layout=FLAT depth=10000 type=rest share=0.474 timed_ns=19.1
+round=1 layout=FLAT depth=10000 type=cancel share=0.378 timed_ns=18.4
+round=1 layout=FLAT depth=10000 type=modify share=0.047 timed_ns=18.3
+round=1 layout=FLAT depth=10000 type=take share=0.100 timed_ns=22.7
+round=1 layout=FLAT depth=10000 fills=1252320
+round=1 layout=SPLIT depth=10000 resting=9566 rep=0 ns_per_msg=10.601
+round=1 layout=SPLIT depth=10000 resting=9566 rep=1 ns_per_msg=10.901
+round=1 layout=SPLIT depth=10000 resting=9566 rep=2 ns_per_msg=10.542
+round=1 layout=SPLIT depth=10000 resting=9566 rep=3 ns_per_msg=10.512
+round=1 layout=SPLIT depth=10000 resting=9566 rep=4 ns_per_msg=10.519
+round=1 layout=SPLIT depth=10000 type=rest share=0.474 timed_ns=18.7
+round=1 layout=SPLIT depth=10000 type=cancel share=0.378 timed_ns=18.2
+round=1 layout=SPLIT depth=10000 type=modify share=0.047 timed_ns=18.7
+round=1 layout=SPLIT depth=10000 type=take share=0.100 timed_ns=22.1
+round=1 layout=SPLIT depth=10000 fills=1252320
+round=1 layout=SPLIT_SIDE depth=10000 resting=9566 rep=0 ns_per_msg=10.335
+round=1 layout=SPLIT_SIDE depth=10000 resting=9566 rep=1 ns_per_msg=10.208
+round=1 layout=SPLIT_SIDE depth=10000 resting=9566 rep=2 ns_per_msg=10.281
+round=1 layout=SPLIT_SIDE depth=10000 resting=9566 rep=3 ns_per_msg=10.224
+round=1 layout=SPLIT_SIDE depth=10000 resting=9566 rep=4 ns_per_msg=10.449
+round=1 layout=SPLIT_SIDE depth=10000 type=rest share=0.474 timed_ns=18.9
+round=1 layout=SPLIT_SIDE depth=10000 type=cancel share=0.378 timed_ns=18.2
+round=1 layout=SPLIT_SIDE depth=10000 type=modify share=0.047 timed_ns=19.0
+round=1 layout=SPLIT_SIDE depth=10000 type=take share=0.100 timed_ns=23.5
+round=1 layout=SPLIT_SIDE depth=10000 fills=1252320
+round=1 layout=FLAT depth=100000 resting=92826 rep=0 ns_per_msg=10.753
+round=1 layout=FLAT depth=100000 resting=92826 rep=1 ns_per_msg=10.791
+round=1 layout=FLAT depth=100000 resting=92826 rep=2 ns_per_msg=11.217
+round=1 layout=FLAT depth=100000 resting=92826 rep=3 ns_per_msg=11.502
+round=1 layout=FLAT depth=100000 resting=92826 rep=4 ns_per_msg=11.041
+round=1 layout=FLAT depth=100000 type=rest share=0.475 timed_ns=19.5
+round=1 layout=FLAT depth=100000 type=cancel share=0.377 timed_ns=20.4
+round=1 layout=FLAT depth=100000 type=modify share=0.047 timed_ns=22.5
+round=1 layout=FLAT depth=100000 type=take share=0.100 timed_ns=25.0
+round=1 layout=FLAT depth=100000 fills=1722978
+round=1 layout=SPLIT depth=100000 resting=92826 rep=0 ns_per_msg=10.929
+round=1 layout=SPLIT depth=100000 resting=92826 rep=1 ns_per_msg=11.063
+round=1 layout=SPLIT depth=100000 resting=92826 rep=2 ns_per_msg=10.744
+round=1 layout=SPLIT depth=100000 resting=92826 rep=3 ns_per_msg=10.895
+round=1 layout=SPLIT depth=100000 resting=92826 rep=4 ns_per_msg=10.707
+round=1 layout=SPLIT depth=100000 type=rest share=0.475 timed_ns=19.1
+round=1 layout=SPLIT depth=100000 type=cancel share=0.377 timed_ns=18.8
+round=1 layout=SPLIT depth=100000 type=modify share=0.047 timed_ns=22.2
+round=1 layout=SPLIT depth=100000 type=take share=0.100 timed_ns=21.9
+round=1 layout=SPLIT depth=100000 fills=1722978
+round=1 layout=SPLIT_SIDE depth=100000 resting=92826 rep=0 ns_per_msg=10.932
+round=1 layout=SPLIT_SIDE depth=100000 resting=92826 rep=1 ns_per_msg=10.790
+round=1 layout=SPLIT_SIDE depth=100000 resting=92826 rep=2 ns_per_msg=10.736
+round=1 layout=SPLIT_SIDE depth=100000 resting=92826 rep=3 ns_per_msg=10.560
+round=1 layout=SPLIT_SIDE depth=100000 resting=92826 rep=4 ns_per_msg=11.043
+round=1 layout=SPLIT_SIDE depth=100000 type=rest share=0.475 timed_ns=19.4
+round=1 layout=SPLIT_SIDE depth=100000 type=cancel share=0.377 timed_ns=20.4
+round=1 layout=SPLIT_SIDE depth=100000 type=modify share=0.047 timed_ns=26.7
+round=1 layout=SPLIT_SIDE depth=100000 type=take share=0.100 timed_ns=25.4
+round=1 layout=SPLIT_SIDE depth=100000 fills=1722978
+round=1 layout=FLAT depth=300000 resting=278801 rep=0 ns_per_msg=17.374
+round=1 layout=FLAT depth=300000 resting=278801 rep=1 ns_per_msg=14.210
+round=1 layout=FLAT depth=300000 resting=278801 rep=2 ns_per_msg=13.118
+round=1 layout=FLAT depth=300000 resting=278801 rep=3 ns_per_msg=12.726
+round=1 layout=FLAT depth=300000 resting=278801 rep=4 ns_per_msg=14.006
+round=1 layout=FLAT depth=300000 type=rest share=0.477 timed_ns=19.5
+round=1 layout=FLAT depth=300000 type=cancel share=0.376 timed_ns=27.0
+round=1 layout=FLAT depth=300000 type=modify share=0.047 timed_ns=30.3
+round=1 layout=FLAT depth=300000 type=take share=0.100 timed_ns=27.8
+round=1 layout=FLAT depth=300000 fills=2892030
+round=1 layout=SPLIT depth=300000 resting=278801 rep=0 ns_per_msg=13.425
+round=1 layout=SPLIT depth=300000 resting=278801 rep=1 ns_per_msg=12.472
+round=1 layout=SPLIT depth=300000 resting=278801 rep=2 ns_per_msg=13.080
+round=1 layout=SPLIT depth=300000 resting=278801 rep=3 ns_per_msg=13.141
+round=1 layout=SPLIT depth=300000 resting=278801 rep=4 ns_per_msg=13.325
+round=1 layout=SPLIT depth=300000 type=rest share=0.477 timed_ns=19.4
+round=1 layout=SPLIT depth=300000 type=cancel share=0.376 timed_ns=23.3
+round=1 layout=SPLIT depth=300000 type=modify share=0.047 timed_ns=48.6
+round=1 layout=SPLIT depth=300000 type=take share=0.100 timed_ns=25.0
+round=1 layout=SPLIT depth=300000 fills=2892030
+round=1 layout=SPLIT_SIDE depth=300000 resting=278801 rep=0 ns_per_msg=14.309
+round=1 layout=SPLIT_SIDE depth=300000 resting=278801 rep=1 ns_per_msg=17.416
+round=1 layout=SPLIT_SIDE depth=300000 resting=278801 rep=2 ns_per_msg=15.482
+round=1 layout=SPLIT_SIDE depth=300000 resting=278801 rep=3 ns_per_msg=13.392
+round=1 layout=SPLIT_SIDE depth=300000 resting=278801 rep=4 ns_per_msg=13.497
+round=1 layout=SPLIT_SIDE depth=300000 type=rest share=0.477 timed_ns=19.0
+round=1 layout=SPLIT_SIDE depth=300000 type=cancel share=0.376 timed_ns=24.0
+round=1 layout=SPLIT_SIDE depth=300000 type=modify share=0.047 timed_ns=44.6
+round=1 layout=SPLIT_SIDE depth=300000 type=take share=0.100 timed_ns=25.6
+round=1 layout=SPLIT_SIDE depth=300000 fills=2892030
+round=1 layout=FLAT depth=600000 resting=559839 rep=0 ns_per_msg=20.387
+round=1 layout=FLAT depth=600000 resting=559839 rep=1 ns_per_msg=15.896
+round=1 layout=FLAT depth=600000 resting=559839 rep=2 ns_per_msg=15.175
+round=1 layout=FLAT depth=600000 resting=559839 rep=3 ns_per_msg=14.643
+round=1 layout=FLAT depth=600000 resting=559839 rep=4 ns_per_msg=14.702
+round=1 layout=FLAT depth=600000 type=rest share=0.478 timed_ns=19.4
+round=1 layout=FLAT depth=600000 type=cancel share=0.375 timed_ns=34.8
+round=1 layout=FLAT depth=600000 type=modify share=0.047 timed_ns=40.2
+round=1 layout=FLAT depth=600000 type=take share=0.100 timed_ns=28.5
+round=1 layout=FLAT depth=600000 fills=4638252
+round=1 layout=SPLIT depth=600000 resting=559839 rep=0 ns_per_msg=15.723
+round=1 layout=SPLIT depth=600000 resting=559839 rep=1 ns_per_msg=17.164
+round=1 layout=SPLIT depth=600000 resting=559839 rep=2 ns_per_msg=16.552
+round=1 layout=SPLIT depth=600000 resting=559839 rep=3 ns_per_msg=13.552
+round=1 layout=SPLIT depth=600000 resting=559839 rep=4 ns_per_msg=14.719
+round=1 layout=SPLIT depth=600000 type=rest share=0.478 timed_ns=19.2
+round=1 layout=SPLIT depth=600000 type=cancel share=0.375 timed_ns=21.9
+round=1 layout=SPLIT depth=600000 type=modify share=0.047 timed_ns=52.8
+round=1 layout=SPLIT depth=600000 type=take share=0.100 timed_ns=23.4
+round=1 layout=SPLIT depth=600000 fills=4638252
+round=1 layout=SPLIT_SIDE depth=600000 resting=559839 rep=0 ns_per_msg=19.695
+round=1 layout=SPLIT_SIDE depth=600000 resting=559839 rep=1 ns_per_msg=20.568
+round=1 layout=SPLIT_SIDE depth=600000 resting=559839 rep=2 ns_per_msg=18.344
+round=1 layout=SPLIT_SIDE depth=600000 resting=559839 rep=3 ns_per_msg=16.739
+round=1 layout=SPLIT_SIDE depth=600000 resting=559839 rep=4 ns_per_msg=17.403
+round=1 layout=SPLIT_SIDE depth=600000 type=rest share=0.478 timed_ns=19.2
+round=1 layout=SPLIT_SIDE depth=600000 type=cancel share=0.375 timed_ns=34.3
+round=1 layout=SPLIT_SIDE depth=600000 type=modify share=0.047 timed_ns=67.3
+round=1 layout=SPLIT_SIDE depth=600000 type=take share=0.100 timed_ns=28.4
+round=1 layout=SPLIT_SIDE depth=600000 fills=4638252
+round=1 layout=FLAT depth=1000000 resting=932161 rep=0 ns_per_msg=23.852
+round=1 layout=FLAT depth=1000000 resting=932161 rep=1 ns_per_msg=20.415
+round=1 layout=FLAT depth=1000000 resting=932161 rep=2 ns_per_msg=20.049
+round=1 layout=FLAT depth=1000000 resting=932161 rep=3 ns_per_msg=21.063
+round=1 layout=FLAT depth=1000000 resting=932161 rep=4 ns_per_msg=20.045
+round=1 layout=FLAT depth=1000000 type=rest share=0.478 timed_ns=18.7
+round=1 layout=FLAT depth=1000000 type=cancel share=0.375 timed_ns=43.0
+round=1 layout=FLAT depth=1000000 type=modify share=0.047 timed_ns=49.7
+round=1 layout=FLAT depth=1000000 type=take share=0.100 timed_ns=29.1
+round=1 layout=FLAT depth=1000000 fills=6978090
+round=1 layout=SPLIT depth=1000000 resting=932161 rep=0 ns_per_msg=22.791
+round=1 layout=SPLIT depth=1000000 resting=932161 rep=1 ns_per_msg=20.248
+round=1 layout=SPLIT depth=1000000 resting=932161 rep=2 ns_per_msg=22.132
+round=1 layout=SPLIT depth=1000000 resting=932161 rep=3 ns_per_msg=17.829
+round=1 layout=SPLIT depth=1000000 resting=932161 rep=4 ns_per_msg=19.166
+round=1 layout=SPLIT depth=1000000 type=rest share=0.478 timed_ns=19.5
+round=1 layout=SPLIT depth=1000000 type=cancel share=0.375 timed_ns=37.7
+round=1 layout=SPLIT depth=1000000 type=modify share=0.047 timed_ns=79.0
+round=1 layout=SPLIT depth=1000000 type=take share=0.100 timed_ns=28.9
+round=1 layout=SPLIT depth=1000000 fills=6978090
+round=1 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=0 ns_per_msg=27.588
+round=1 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=1 ns_per_msg=19.717
+round=1 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=2 ns_per_msg=19.857
+round=1 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=3 ns_per_msg=19.760
+round=1 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=4 ns_per_msg=20.035
+round=1 layout=SPLIT_SIDE depth=1000000 type=rest share=0.478 timed_ns=18.9
+round=1 layout=SPLIT_SIDE depth=1000000 type=cancel share=0.375 timed_ns=39.7
+round=1 layout=SPLIT_SIDE depth=1000000 type=modify share=0.047 timed_ns=74.3
+round=1 layout=SPLIT_SIDE depth=1000000 type=take share=0.100 timed_ns=29.0
+round=1 layout=SPLIT_SIDE depth=1000000 fills=6978090
+round=1 layout=FLAT depth=1500000 resting=1396823 rep=0 ns_per_msg=31.057
+round=1 layout=FLAT depth=1500000 resting=1396823 rep=1 ns_per_msg=23.838
+round=1 layout=FLAT depth=1500000 resting=1396823 rep=2 ns_per_msg=23.801
+round=1 layout=FLAT depth=1500000 resting=1396823 rep=3 ns_per_msg=23.882
+round=1 layout=FLAT depth=1500000 resting=1396823 rep=4 ns_per_msg=24.987
+round=1 layout=FLAT depth=1500000 type=rest share=0.480 timed_ns=19.2
+round=1 layout=FLAT depth=1500000 type=cancel share=0.373 timed_ns=60.8
+round=1 layout=FLAT depth=1500000 type=modify share=0.046 timed_ns=68.9
+round=1 layout=FLAT depth=1500000 type=take share=0.100 timed_ns=34.6
+round=1 layout=FLAT depth=1500000 fills=9903660
+round=1 layout=SPLIT depth=1500000 resting=1396823 rep=0 ns_per_msg=26.840
+round=1 layout=SPLIT depth=1500000 resting=1396823 rep=1 ns_per_msg=21.692
+round=1 layout=SPLIT depth=1500000 resting=1396823 rep=2 ns_per_msg=21.542
+round=1 layout=SPLIT depth=1500000 resting=1396823 rep=3 ns_per_msg=22.296
+round=1 layout=SPLIT depth=1500000 resting=1396823 rep=4 ns_per_msg=21.534
+round=1 layout=SPLIT depth=1500000 type=rest share=0.480 timed_ns=18.6
+round=1 layout=SPLIT depth=1500000 type=cancel share=0.373 timed_ns=42.9
+round=1 layout=SPLIT depth=1500000 type=modify share=0.046 timed_ns=81.6
+round=1 layout=SPLIT depth=1500000 type=take share=0.100 timed_ns=27.6
+round=1 layout=SPLIT depth=1500000 fills=9903660
+round=1 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=0 ns_per_msg=28.621
+round=1 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=1 ns_per_msg=23.744
+round=1 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=2 ns_per_msg=23.419
+round=1 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=3 ns_per_msg=23.691
+round=1 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=4 ns_per_msg=23.490
+round=1 layout=SPLIT_SIDE depth=1500000 type=rest share=0.480 timed_ns=18.7
+round=1 layout=SPLIT_SIDE depth=1500000 type=cancel share=0.373 timed_ns=52.2
+round=1 layout=SPLIT_SIDE depth=1500000 type=modify share=0.046 timed_ns=81.6
+round=1 layout=SPLIT_SIDE depth=1500000 type=take share=0.100 timed_ns=30.7
+round=1 layout=SPLIT_SIDE depth=1500000 fills=9903660
+round=1 layout=FLAT depth=3000000 resting=2791428 rep=0 ns_per_msg=31.281
+round=1 layout=FLAT depth=3000000 resting=2791428 rep=1 ns_per_msg=27.729
+round=1 layout=FLAT depth=3000000 resting=2791428 rep=2 ns_per_msg=27.569
+round=1 layout=FLAT depth=3000000 resting=2791428 rep=3 ns_per_msg=29.580
+round=1 layout=FLAT depth=3000000 resting=2791428 rep=4 ns_per_msg=28.491
+round=1 layout=FLAT depth=3000000 type=rest share=0.481 timed_ns=19.1
+round=1 layout=FLAT depth=3000000 type=cancel share=0.373 timed_ns=73.6
+round=1 layout=FLAT depth=3000000 type=modify share=0.046 timed_ns=79.5
+round=1 layout=FLAT depth=3000000 type=take share=0.100 timed_ns=34.8
+round=1 layout=FLAT depth=3000000 fills=18627180
+round=1 layout=SPLIT depth=3000000 resting=2791428 rep=0 ns_per_msg=31.598
+round=1 layout=SPLIT depth=3000000 resting=2791428 rep=1 ns_per_msg=26.951
+round=1 layout=SPLIT depth=3000000 resting=2791428 rep=2 ns_per_msg=26.809
+round=1 layout=SPLIT depth=3000000 resting=2791428 rep=3 ns_per_msg=27.178
+round=1 layout=SPLIT depth=3000000 resting=2791428 rep=4 ns_per_msg=26.969
+round=1 layout=SPLIT depth=3000000 type=rest share=0.481 timed_ns=24.3
+round=1 layout=SPLIT depth=3000000 type=cancel share=0.373 timed_ns=95.5
+round=1 layout=SPLIT depth=3000000 type=modify share=0.046 timed_ns=127.7
+round=1 layout=SPLIT depth=3000000 type=take share=0.100 timed_ns=42.8
+round=1 layout=SPLIT depth=3000000 fills=18627180
+round=1 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=0 ns_per_msg=40.865
+round=1 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=1 ns_per_msg=27.553
+round=1 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=2 ns_per_msg=27.671
+round=1 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=3 ns_per_msg=27.819
+round=1 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=4 ns_per_msg=27.299
+round=1 layout=SPLIT_SIDE depth=3000000 type=rest share=0.481 timed_ns=18.8
+round=1 layout=SPLIT_SIDE depth=3000000 type=cancel share=0.373 timed_ns=73.1
+round=1 layout=SPLIT_SIDE depth=3000000 type=modify share=0.046 timed_ns=90.7
+round=1 layout=SPLIT_SIDE depth=3000000 type=take share=0.100 timed_ns=33.0
+round=1 layout=SPLIT_SIDE depth=3000000 fills=18627180
+round=2 layout=SPLIT depth=10000 resting=9566 rep=0 ns_per_msg=13.162
+round=2 layout=SPLIT depth=10000 resting=9566 rep=1 ns_per_msg=10.600
+round=2 layout=SPLIT depth=10000 resting=9566 rep=2 ns_per_msg=10.836
+round=2 layout=SPLIT depth=10000 resting=9566 rep=3 ns_per_msg=10.778
+round=2 layout=SPLIT depth=10000 resting=9566 rep=4 ns_per_msg=10.789
+round=2 layout=SPLIT depth=10000 type=rest share=0.474 timed_ns=18.9
+round=2 layout=SPLIT depth=10000 type=cancel share=0.378 timed_ns=18.3
+round=2 layout=SPLIT depth=10000 type=modify share=0.047 timed_ns=18.7
+round=2 layout=SPLIT depth=10000 type=take share=0.100 timed_ns=22.4
+round=2 layout=SPLIT depth=10000 fills=1252320
+round=2 layout=SPLIT_SIDE depth=10000 resting=9566 rep=0 ns_per_msg=12.636
+round=2 layout=SPLIT_SIDE depth=10000 resting=9566 rep=1 ns_per_msg=10.351
+round=2 layout=SPLIT_SIDE depth=10000 resting=9566 rep=2 ns_per_msg=10.424
+round=2 layout=SPLIT_SIDE depth=10000 resting=9566 rep=3 ns_per_msg=10.354
+round=2 layout=SPLIT_SIDE depth=10000 resting=9566 rep=4 ns_per_msg=10.470
+round=2 layout=SPLIT_SIDE depth=10000 type=rest share=0.474 timed_ns=20.0
+round=2 layout=SPLIT_SIDE depth=10000 type=cancel share=0.378 timed_ns=18.8
+round=2 layout=SPLIT_SIDE depth=10000 type=modify share=0.047 timed_ns=19.1
+round=2 layout=SPLIT_SIDE depth=10000 type=take share=0.100 timed_ns=25.9
+round=2 layout=SPLIT_SIDE depth=10000 fills=1252320
+round=2 layout=FLAT depth=10000 resting=9566 rep=0 ns_per_msg=13.423
+round=2 layout=FLAT depth=10000 resting=9566 rep=1 ns_per_msg=11.401
+round=2 layout=FLAT depth=10000 resting=9566 rep=2 ns_per_msg=10.833
+round=2 layout=FLAT depth=10000 resting=9566 rep=3 ns_per_msg=11.055
+round=2 layout=FLAT depth=10000 resting=9566 rep=4 ns_per_msg=10.761
+round=2 layout=FLAT depth=10000 type=rest share=0.474 timed_ns=19.7
+round=2 layout=FLAT depth=10000 type=cancel share=0.378 timed_ns=19.1
+round=2 layout=FLAT depth=10000 type=modify share=0.047 timed_ns=19.6
+round=2 layout=FLAT depth=10000 type=take share=0.100 timed_ns=24.9
+round=2 layout=FLAT depth=10000 fills=1252320
+round=2 layout=SPLIT depth=100000 resting=92826 rep=0 ns_per_msg=11.717
+round=2 layout=SPLIT depth=100000 resting=92826 rep=1 ns_per_msg=10.822
+round=2 layout=SPLIT depth=100000 resting=92826 rep=2 ns_per_msg=10.998
+round=2 layout=SPLIT depth=100000 resting=92826 rep=3 ns_per_msg=11.412
+round=2 layout=SPLIT depth=100000 resting=92826 rep=4 ns_per_msg=12.267
+round=2 layout=SPLIT depth=100000 type=rest share=0.475 timed_ns=19.2
+round=2 layout=SPLIT depth=100000 type=cancel share=0.377 timed_ns=18.6
+round=2 layout=SPLIT depth=100000 type=modify share=0.047 timed_ns=21.2
+round=2 layout=SPLIT depth=100000 type=take share=0.100 timed_ns=23.3
+round=2 layout=SPLIT depth=100000 fills=1722978
+round=2 layout=SPLIT_SIDE depth=100000 resting=92826 rep=0 ns_per_msg=11.303
+round=2 layout=SPLIT_SIDE depth=100000 resting=92826 rep=1 ns_per_msg=10.364
+round=2 layout=SPLIT_SIDE depth=100000 resting=92826 rep=2 ns_per_msg=10.525
+round=2 layout=SPLIT_SIDE depth=100000 resting=92826 rep=3 ns_per_msg=10.541
+round=2 layout=SPLIT_SIDE depth=100000 resting=92826 rep=4 ns_per_msg=10.521
+round=2 layout=SPLIT_SIDE depth=100000 type=rest share=0.475 timed_ns=19.4
+round=2 layout=SPLIT_SIDE depth=100000 type=cancel share=0.377 timed_ns=18.7
+round=2 layout=SPLIT_SIDE depth=100000 type=modify share=0.047 timed_ns=18.9
+round=2 layout=SPLIT_SIDE depth=100000 type=take share=0.100 timed_ns=23.1
+round=2 layout=SPLIT_SIDE depth=100000 fills=1722978
+round=2 layout=FLAT depth=100000 resting=92826 rep=0 ns_per_msg=11.588
+round=2 layout=FLAT depth=100000 resting=92826 rep=1 ns_per_msg=10.822
+round=2 layout=FLAT depth=100000 resting=92826 rep=2 ns_per_msg=11.036
+round=2 layout=FLAT depth=100000 resting=92826 rep=3 ns_per_msg=11.128
+round=2 layout=FLAT depth=100000 resting=92826 rep=4 ns_per_msg=10.914
+round=2 layout=FLAT depth=100000 type=rest share=0.475 timed_ns=19.0
+round=2 layout=FLAT depth=100000 type=cancel share=0.377 timed_ns=20.0
+round=2 layout=FLAT depth=100000 type=modify share=0.047 timed_ns=21.1
+round=2 layout=FLAT depth=100000 type=take share=0.100 timed_ns=23.7
+round=2 layout=FLAT depth=100000 fills=1722978
+round=2 layout=SPLIT depth=300000 resting=278801 rep=0 ns_per_msg=12.232
+round=2 layout=SPLIT depth=300000 resting=278801 rep=1 ns_per_msg=11.868
+round=2 layout=SPLIT depth=300000 resting=278801 rep=2 ns_per_msg=12.529
+round=2 layout=SPLIT depth=300000 resting=278801 rep=3 ns_per_msg=11.418
+round=2 layout=SPLIT depth=300000 resting=278801 rep=4 ns_per_msg=12.608
+round=2 layout=SPLIT depth=300000 type=rest share=0.477 timed_ns=18.8
+round=2 layout=SPLIT depth=300000 type=cancel share=0.376 timed_ns=20.6
+round=2 layout=SPLIT depth=300000 type=modify share=0.047 timed_ns=36.7
+round=2 layout=SPLIT depth=300000 type=take share=0.100 timed_ns=22.9
+round=2 layout=SPLIT depth=300000 fills=2892030
+round=2 layout=SPLIT_SIDE depth=300000 resting=278801 rep=0 ns_per_msg=14.693
+round=2 layout=SPLIT_SIDE depth=300000 resting=278801 rep=1 ns_per_msg=12.137
+round=2 layout=SPLIT_SIDE depth=300000 resting=278801 rep=2 ns_per_msg=13.571
+round=2 layout=SPLIT_SIDE depth=300000 resting=278801 rep=3 ns_per_msg=13.143
+round=2 layout=SPLIT_SIDE depth=300000 resting=278801 rep=4 ns_per_msg=11.627
+round=2 layout=SPLIT_SIDE depth=300000 type=rest share=0.477 timed_ns=19.1
+round=2 layout=SPLIT_SIDE depth=300000 type=cancel share=0.376 timed_ns=21.8
+round=2 layout=SPLIT_SIDE depth=300000 type=modify share=0.047 timed_ns=41.1
+round=2 layout=SPLIT_SIDE depth=300000 type=take share=0.100 timed_ns=24.1
+round=2 layout=SPLIT_SIDE depth=300000 fills=2892030
+round=2 layout=FLAT depth=300000 resting=278801 rep=0 ns_per_msg=12.618
+round=2 layout=FLAT depth=300000 resting=278801 rep=1 ns_per_msg=11.297
+round=2 layout=FLAT depth=300000 resting=278801 rep=2 ns_per_msg=12.236
+round=2 layout=FLAT depth=300000 resting=278801 rep=3 ns_per_msg=10.939
+round=2 layout=FLAT depth=300000 resting=278801 rep=4 ns_per_msg=12.950
+round=2 layout=FLAT depth=300000 type=rest share=0.477 timed_ns=19.0
+round=2 layout=FLAT depth=300000 type=cancel share=0.376 timed_ns=20.0
+round=2 layout=FLAT depth=300000 type=modify share=0.047 timed_ns=21.0
+round=2 layout=FLAT depth=300000 type=take share=0.100 timed_ns=23.6
+round=2 layout=FLAT depth=300000 fills=2892030
+round=2 layout=SPLIT depth=600000 resting=559839 rep=0 ns_per_msg=14.290
+round=2 layout=SPLIT depth=600000 resting=559839 rep=1 ns_per_msg=15.285
+round=2 layout=SPLIT depth=600000 resting=559839 rep=2 ns_per_msg=12.921
+round=2 layout=SPLIT depth=600000 resting=559839 rep=3 ns_per_msg=13.125
+round=2 layout=SPLIT depth=600000 resting=559839 rep=4 ns_per_msg=12.885
+round=2 layout=SPLIT depth=600000 type=rest share=0.478 timed_ns=19.2
+round=2 layout=SPLIT depth=600000 type=cancel share=0.375 timed_ns=20.6
+round=2 layout=SPLIT depth=600000 type=modify share=0.047 timed_ns=46.1
+round=2 layout=SPLIT depth=600000 type=take share=0.100 timed_ns=22.4
+round=2 layout=SPLIT depth=600000 fills=4638252
+round=2 layout=SPLIT_SIDE depth=600000 resting=559839 rep=0 ns_per_msg=20.362
+round=2 layout=SPLIT_SIDE depth=600000 resting=559839 rep=1 ns_per_msg=19.517
+round=2 layout=SPLIT_SIDE depth=600000 resting=559839 rep=2 ns_per_msg=14.514
+round=2 layout=SPLIT_SIDE depth=600000 resting=559839 rep=3 ns_per_msg=15.492
+round=2 layout=SPLIT_SIDE depth=600000 resting=559839 rep=4 ns_per_msg=14.819
+round=2 layout=SPLIT_SIDE depth=600000 type=rest share=0.478 timed_ns=19.2
+round=2 layout=SPLIT_SIDE depth=600000 type=cancel share=0.375 timed_ns=26.0
+round=2 layout=SPLIT_SIDE depth=600000 type=modify share=0.047 timed_ns=55.3
+round=2 layout=SPLIT_SIDE depth=600000 type=take share=0.100 timed_ns=25.9
+round=2 layout=SPLIT_SIDE depth=600000 fills=4638252
+round=2 layout=FLAT depth=600000 resting=559839 rep=0 ns_per_msg=15.218
+round=2 layout=FLAT depth=600000 resting=559839 rep=1 ns_per_msg=15.076
+round=2 layout=FLAT depth=600000 resting=559839 rep=2 ns_per_msg=15.146
+round=2 layout=FLAT depth=600000 resting=559839 rep=3 ns_per_msg=15.591
+round=2 layout=FLAT depth=600000 resting=559839 rep=4 ns_per_msg=13.836
+round=2 layout=FLAT depth=600000 type=rest share=0.478 timed_ns=19.1
+round=2 layout=FLAT depth=600000 type=cancel share=0.375 timed_ns=27.3
+round=2 layout=FLAT depth=600000 type=modify share=0.047 timed_ns=31.0
+round=2 layout=FLAT depth=600000 type=take share=0.100 timed_ns=25.7
+round=2 layout=FLAT depth=600000 fills=4638252
+round=2 layout=SPLIT depth=1000000 resting=932161 rep=0 ns_per_msg=24.379
+round=2 layout=SPLIT depth=1000000 resting=932161 rep=1 ns_per_msg=18.953
+round=2 layout=SPLIT depth=1000000 resting=932161 rep=2 ns_per_msg=22.079
+round=2 layout=SPLIT depth=1000000 resting=932161 rep=3 ns_per_msg=18.206
+round=2 layout=SPLIT depth=1000000 resting=932161 rep=4 ns_per_msg=19.820
+round=2 layout=SPLIT depth=1000000 type=rest share=0.478 timed_ns=19.3
+round=2 layout=SPLIT depth=1000000 type=cancel share=0.375 timed_ns=34.5
+round=2 layout=SPLIT depth=1000000 type=modify share=0.047 timed_ns=76.6
+round=2 layout=SPLIT depth=1000000 type=take share=0.100 timed_ns=28.6
+round=2 layout=SPLIT depth=1000000 fills=6978090
+round=2 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=0 ns_per_msg=21.759
+round=2 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=1 ns_per_msg=20.876
+round=2 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=2 ns_per_msg=19.787
+round=2 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=3 ns_per_msg=20.643
+round=2 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=4 ns_per_msg=20.459
+round=2 layout=SPLIT_SIDE depth=1000000 type=rest share=0.478 timed_ns=18.7
+round=2 layout=SPLIT_SIDE depth=1000000 type=cancel share=0.375 timed_ns=40.0
+round=2 layout=SPLIT_SIDE depth=1000000 type=modify share=0.047 timed_ns=75.1
+round=2 layout=SPLIT_SIDE depth=1000000 type=take share=0.100 timed_ns=27.9
+round=2 layout=SPLIT_SIDE depth=1000000 fills=6978090
+round=2 layout=FLAT depth=1000000 resting=932161 rep=0 ns_per_msg=23.632
+round=2 layout=FLAT depth=1000000 resting=932161 rep=1 ns_per_msg=24.699
+round=2 layout=FLAT depth=1000000 resting=932161 rep=2 ns_per_msg=21.001
+round=2 layout=FLAT depth=1000000 resting=932161 rep=3 ns_per_msg=21.354
+round=2 layout=FLAT depth=1000000 resting=932161 rep=4 ns_per_msg=21.469
+round=2 layout=FLAT depth=1000000 type=rest share=0.478 timed_ns=19.3
+round=2 layout=FLAT depth=1000000 type=cancel share=0.375 timed_ns=48.2
+round=2 layout=FLAT depth=1000000 type=modify share=0.047 timed_ns=55.3
+round=2 layout=FLAT depth=1000000 type=take share=0.100 timed_ns=31.5
+round=2 layout=FLAT depth=1000000 fills=6978090
+round=2 layout=SPLIT depth=1500000 resting=1396823 rep=0 ns_per_msg=22.796
+round=2 layout=SPLIT depth=1500000 resting=1396823 rep=1 ns_per_msg=22.350
+round=2 layout=SPLIT depth=1500000 resting=1396823 rep=2 ns_per_msg=24.015
+round=2 layout=SPLIT depth=1500000 resting=1396823 rep=3 ns_per_msg=22.169
+round=2 layout=SPLIT depth=1500000 resting=1396823 rep=4 ns_per_msg=21.819
+round=2 layout=SPLIT depth=1500000 type=rest share=0.480 timed_ns=18.6
+round=2 layout=SPLIT depth=1500000 type=cancel share=0.373 timed_ns=45.2
+round=2 layout=SPLIT depth=1500000 type=modify share=0.046 timed_ns=82.6
+round=2 layout=SPLIT depth=1500000 type=take share=0.100 timed_ns=29.2
+round=2 layout=SPLIT depth=1500000 fills=9903660
+round=2 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=0 ns_per_msg=24.769
+round=2 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=1 ns_per_msg=24.815
+round=2 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=2 ns_per_msg=24.461
+round=2 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=3 ns_per_msg=24.970
+round=2 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=4 ns_per_msg=24.862
+round=2 layout=SPLIT_SIDE depth=1500000 type=rest share=0.480 timed_ns=18.6
+round=2 layout=SPLIT_SIDE depth=1500000 type=cancel share=0.373 timed_ns=51.0
+round=2 layout=SPLIT_SIDE depth=1500000 type=modify share=0.046 timed_ns=81.5
+round=2 layout=SPLIT_SIDE depth=1500000 type=take share=0.100 timed_ns=29.8
+round=2 layout=SPLIT_SIDE depth=1500000 fills=9903660
+round=2 layout=FLAT depth=1500000 resting=1396823 rep=0 ns_per_msg=28.119
+round=2 layout=FLAT depth=1500000 resting=1396823 rep=1 ns_per_msg=24.368
+round=2 layout=FLAT depth=1500000 resting=1396823 rep=2 ns_per_msg=23.821
+round=2 layout=FLAT depth=1500000 resting=1396823 rep=3 ns_per_msg=24.650
+round=2 layout=FLAT depth=1500000 resting=1396823 rep=4 ns_per_msg=25.260
+round=2 layout=FLAT depth=1500000 type=rest share=0.480 timed_ns=18.7
+round=2 layout=FLAT depth=1500000 type=cancel share=0.373 timed_ns=57.6
+round=2 layout=FLAT depth=1500000 type=modify share=0.046 timed_ns=66.3
+round=2 layout=FLAT depth=1500000 type=take share=0.100 timed_ns=32.3
+round=2 layout=FLAT depth=1500000 fills=9903660
+round=2 layout=SPLIT depth=3000000 resting=2791428 rep=0 ns_per_msg=31.310
+round=2 layout=SPLIT depth=3000000 resting=2791428 rep=1 ns_per_msg=27.147
+round=2 layout=SPLIT depth=3000000 resting=2791428 rep=2 ns_per_msg=26.939
+round=2 layout=SPLIT depth=3000000 resting=2791428 rep=3 ns_per_msg=28.034
+round=2 layout=SPLIT depth=3000000 resting=2791428 rep=4 ns_per_msg=27.016
+round=2 layout=SPLIT depth=3000000 type=rest share=0.481 timed_ns=18.8
+round=2 layout=SPLIT depth=3000000 type=cancel share=0.373 timed_ns=64.3
+round=2 layout=SPLIT depth=3000000 type=modify share=0.046 timed_ns=88.3
+round=2 layout=SPLIT depth=3000000 type=take share=0.100 timed_ns=32.5
+round=2 layout=SPLIT depth=3000000 fills=18627180
+round=2 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=0 ns_per_msg=31.498
+round=2 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=1 ns_per_msg=27.546
+round=2 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=2 ns_per_msg=28.196
+round=2 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=3 ns_per_msg=27.364
+round=2 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=4 ns_per_msg=27.401
+round=2 layout=SPLIT_SIDE depth=3000000 type=rest share=0.481 timed_ns=18.8
+round=2 layout=SPLIT_SIDE depth=3000000 type=cancel share=0.373 timed_ns=67.9
+round=2 layout=SPLIT_SIDE depth=3000000 type=modify share=0.046 timed_ns=86.8
+round=2 layout=SPLIT_SIDE depth=3000000 type=take share=0.100 timed_ns=32.5
+round=2 layout=SPLIT_SIDE depth=3000000 fills=18627180
+round=2 layout=FLAT depth=3000000 resting=2791428 rep=0 ns_per_msg=30.221
+round=2 layout=FLAT depth=3000000 resting=2791428 rep=1 ns_per_msg=30.601
+round=2 layout=FLAT depth=3000000 resting=2791428 rep=2 ns_per_msg=28.842
+round=2 layout=FLAT depth=3000000 resting=2791428 rep=3 ns_per_msg=28.479
+round=2 layout=FLAT depth=3000000 resting=2791428 rep=4 ns_per_msg=27.961
+round=2 layout=FLAT depth=3000000 type=rest share=0.481 timed_ns=18.9
+round=2 layout=FLAT depth=3000000 type=cancel share=0.373 timed_ns=72.4
+round=2 layout=FLAT depth=3000000 type=modify share=0.046 timed_ns=79.2
+round=2 layout=FLAT depth=3000000 type=take share=0.100 timed_ns=34.1
+round=2 layout=FLAT depth=3000000 fills=18627180
+round=3 layout=SPLIT_SIDE depth=10000 resting=9566 rep=0 ns_per_msg=11.307
+round=3 layout=SPLIT_SIDE depth=10000 resting=9566 rep=1 ns_per_msg=10.569
+round=3 layout=SPLIT_SIDE depth=10000 resting=9566 rep=2 ns_per_msg=10.647
+round=3 layout=SPLIT_SIDE depth=10000 resting=9566 rep=3 ns_per_msg=10.497
+round=3 layout=SPLIT_SIDE depth=10000 resting=9566 rep=4 ns_per_msg=11.511
+round=3 layout=SPLIT_SIDE depth=10000 type=rest share=0.474 timed_ns=19.3
+round=3 layout=SPLIT_SIDE depth=10000 type=cancel share=0.378 timed_ns=18.4
+round=3 layout=SPLIT_SIDE depth=10000 type=modify share=0.047 timed_ns=18.9
+round=3 layout=SPLIT_SIDE depth=10000 type=take share=0.100 timed_ns=23.8
+round=3 layout=SPLIT_SIDE depth=10000 fills=1252320
+round=3 layout=FLAT depth=10000 resting=9566 rep=0 ns_per_msg=11.654
+round=3 layout=FLAT depth=10000 resting=9566 rep=1 ns_per_msg=10.772
+round=3 layout=FLAT depth=10000 resting=9566 rep=2 ns_per_msg=11.180
+round=3 layout=FLAT depth=10000 resting=9566 rep=3 ns_per_msg=11.377
+round=3 layout=FLAT depth=10000 resting=9566 rep=4 ns_per_msg=10.743
+round=3 layout=FLAT depth=10000 type=rest share=0.474 timed_ns=19.1
+round=3 layout=FLAT depth=10000 type=cancel share=0.378 timed_ns=18.7
+round=3 layout=FLAT depth=10000 type=modify share=0.047 timed_ns=19.1
+round=3 layout=FLAT depth=10000 type=take share=0.100 timed_ns=24.2
+round=3 layout=FLAT depth=10000 fills=1252320
+round=3 layout=SPLIT depth=10000 resting=9566 rep=0 ns_per_msg=12.693
+round=3 layout=SPLIT depth=10000 resting=9566 rep=1 ns_per_msg=10.820
+round=3 layout=SPLIT depth=10000 resting=9566 rep=2 ns_per_msg=10.662
+round=3 layout=SPLIT depth=10000 resting=9566 rep=3 ns_per_msg=10.780
+round=3 layout=SPLIT depth=10000 resting=9566 rep=4 ns_per_msg=10.580
+round=3 layout=SPLIT depth=10000 type=rest share=0.474 timed_ns=19.3
+round=3 layout=SPLIT depth=10000 type=cancel share=0.378 timed_ns=18.7
+round=3 layout=SPLIT depth=10000 type=modify share=0.047 timed_ns=19.3
+round=3 layout=SPLIT depth=10000 type=take share=0.100 timed_ns=22.3
+round=3 layout=SPLIT depth=10000 fills=1252320
+round=3 layout=SPLIT_SIDE depth=100000 resting=92826 rep=0 ns_per_msg=11.422
+round=3 layout=SPLIT_SIDE depth=100000 resting=92826 rep=1 ns_per_msg=10.484
+round=3 layout=SPLIT_SIDE depth=100000 resting=92826 rep=2 ns_per_msg=10.445
+round=3 layout=SPLIT_SIDE depth=100000 resting=92826 rep=3 ns_per_msg=10.592
+round=3 layout=SPLIT_SIDE depth=100000 resting=92826 rep=4 ns_per_msg=12.713
+round=3 layout=SPLIT_SIDE depth=100000 type=rest share=0.475 timed_ns=19.3
+round=3 layout=SPLIT_SIDE depth=100000 type=cancel share=0.377 timed_ns=18.6
+round=3 layout=SPLIT_SIDE depth=100000 type=modify share=0.047 timed_ns=20.2
+round=3 layout=SPLIT_SIDE depth=100000 type=take share=0.100 timed_ns=24.2
+round=3 layout=SPLIT_SIDE depth=100000 fills=1722978
+round=3 layout=FLAT depth=100000 resting=92826 rep=0 ns_per_msg=11.742
+round=3 layout=FLAT depth=100000 resting=92826 rep=1 ns_per_msg=10.955
+round=3 layout=FLAT depth=100000 resting=92826 rep=2 ns_per_msg=11.233
+round=3 layout=FLAT depth=100000 resting=92826 rep=3 ns_per_msg=11.139
+round=3 layout=FLAT depth=100000 resting=92826 rep=4 ns_per_msg=10.925
+round=3 layout=FLAT depth=100000 type=rest share=0.475 timed_ns=19.4
+round=3 layout=FLAT depth=100000 type=cancel share=0.377 timed_ns=19.1
+round=3 layout=FLAT depth=100000 type=modify share=0.047 timed_ns=19.9
+round=3 layout=FLAT depth=100000 type=take share=0.100 timed_ns=23.8
+round=3 layout=FLAT depth=100000 fills=1722978
+round=3 layout=SPLIT depth=100000 resting=92826 rep=0 ns_per_msg=12.205
+round=3 layout=SPLIT depth=100000 resting=92826 rep=1 ns_per_msg=10.884
+round=3 layout=SPLIT depth=100000 resting=92826 rep=2 ns_per_msg=11.268
+round=3 layout=SPLIT depth=100000 resting=92826 rep=3 ns_per_msg=11.578
+round=3 layout=SPLIT depth=100000 resting=92826 rep=4 ns_per_msg=11.200
+round=3 layout=SPLIT depth=100000 type=rest share=0.475 timed_ns=18.9
+round=3 layout=SPLIT depth=100000 type=cancel share=0.377 timed_ns=18.8
+round=3 layout=SPLIT depth=100000 type=modify share=0.047 timed_ns=23.0
+round=3 layout=SPLIT depth=100000 type=take share=0.100 timed_ns=21.6
+round=3 layout=SPLIT depth=100000 fills=1722978
+round=3 layout=SPLIT_SIDE depth=300000 resting=278801 rep=0 ns_per_msg=12.598
+round=3 layout=SPLIT_SIDE depth=300000 resting=278801 rep=1 ns_per_msg=11.387
+round=3 layout=SPLIT_SIDE depth=300000 resting=278801 rep=2 ns_per_msg=11.604
+round=3 layout=SPLIT_SIDE depth=300000 resting=278801 rep=3 ns_per_msg=12.500
+round=3 layout=SPLIT_SIDE depth=300000 resting=278801 rep=4 ns_per_msg=11.555
+round=3 layout=SPLIT_SIDE depth=300000 type=rest share=0.477 timed_ns=19.3
+round=3 layout=SPLIT_SIDE depth=300000 type=cancel share=0.376 timed_ns=19.5
+round=3 layout=SPLIT_SIDE depth=300000 type=modify share=0.047 timed_ns=26.7
+round=3 layout=SPLIT_SIDE depth=300000 type=take share=0.100 timed_ns=24.3
+round=3 layout=SPLIT_SIDE depth=300000 fills=2892030
+round=3 layout=FLAT depth=300000 resting=278801 rep=0 ns_per_msg=12.223
+round=3 layout=FLAT depth=300000 resting=278801 rep=1 ns_per_msg=12.385
+round=3 layout=FLAT depth=300000 resting=278801 rep=2 ns_per_msg=11.369
+round=3 layout=FLAT depth=300000 resting=278801 rep=3 ns_per_msg=12.093
+round=3 layout=FLAT depth=300000 resting=278801 rep=4 ns_per_msg=11.388
+round=3 layout=FLAT depth=300000 type=rest share=0.477 timed_ns=19.2
+round=3 layout=FLAT depth=300000 type=cancel share=0.376 timed_ns=21.7
+round=3 layout=FLAT depth=300000 type=modify share=0.047 timed_ns=24.1
+round=3 layout=FLAT depth=300000 type=take share=0.100 timed_ns=24.6
+round=3 layout=FLAT depth=300000 fills=2892030
+round=3 layout=SPLIT depth=300000 resting=278801 rep=0 ns_per_msg=12.360
+round=3 layout=SPLIT depth=300000 resting=278801 rep=1 ns_per_msg=11.786
+round=3 layout=SPLIT depth=300000 resting=278801 rep=2 ns_per_msg=11.939
+round=3 layout=SPLIT depth=300000 resting=278801 rep=3 ns_per_msg=11.382
+round=3 layout=SPLIT depth=300000 resting=278801 rep=4 ns_per_msg=11.207
+round=3 layout=SPLIT depth=300000 type=rest share=0.477 timed_ns=19.2
+round=3 layout=SPLIT depth=300000 type=cancel share=0.376 timed_ns=26.9
+round=3 layout=SPLIT depth=300000 type=modify share=0.047 timed_ns=54.7
+round=3 layout=SPLIT depth=300000 type=take share=0.100 timed_ns=25.5
+round=3 layout=SPLIT depth=300000 fills=2892030
+round=3 layout=SPLIT_SIDE depth=600000 resting=559839 rep=0 ns_per_msg=17.880
+round=3 layout=SPLIT_SIDE depth=600000 resting=559839 rep=1 ns_per_msg=17.126
+round=3 layout=SPLIT_SIDE depth=600000 resting=559839 rep=2 ns_per_msg=15.346
+round=3 layout=SPLIT_SIDE depth=600000 resting=559839 rep=3 ns_per_msg=17.592
+round=3 layout=SPLIT_SIDE depth=600000 resting=559839 rep=4 ns_per_msg=15.611
+round=3 layout=SPLIT_SIDE depth=600000 type=rest share=0.478 timed_ns=19.0
+round=3 layout=SPLIT_SIDE depth=600000 type=cancel share=0.375 timed_ns=28.3
+round=3 layout=SPLIT_SIDE depth=600000 type=modify share=0.047 timed_ns=59.9
+round=3 layout=SPLIT_SIDE depth=600000 type=take share=0.100 timed_ns=25.8
+round=3 layout=SPLIT_SIDE depth=600000 fills=4638252
+round=3 layout=FLAT depth=600000 resting=559839 rep=0 ns_per_msg=16.603
+round=3 layout=FLAT depth=600000 resting=559839 rep=1 ns_per_msg=15.758
+round=3 layout=FLAT depth=600000 resting=559839 rep=2 ns_per_msg=16.291
+round=3 layout=FLAT depth=600000 resting=559839 rep=3 ns_per_msg=13.989
+round=3 layout=FLAT depth=600000 resting=559839 rep=4 ns_per_msg=14.289
+round=3 layout=FLAT depth=600000 type=rest share=0.478 timed_ns=19.2
+round=3 layout=FLAT depth=600000 type=cancel share=0.375 timed_ns=25.9
+round=3 layout=FLAT depth=600000 type=modify share=0.047 timed_ns=29.0
+round=3 layout=FLAT depth=600000 type=take share=0.100 timed_ns=26.4
+round=3 layout=FLAT depth=600000 fills=4638252
+round=3 layout=SPLIT depth=600000 resting=559839 rep=0 ns_per_msg=14.209
+round=3 layout=SPLIT depth=600000 resting=559839 rep=1 ns_per_msg=12.980
+round=3 layout=SPLIT depth=600000 resting=559839 rep=2 ns_per_msg=14.973
+round=3 layout=SPLIT depth=600000 resting=559839 rep=3 ns_per_msg=13.516
+round=3 layout=SPLIT depth=600000 resting=559839 rep=4 ns_per_msg=12.719
+round=3 layout=SPLIT depth=600000 type=rest share=0.478 timed_ns=19.2
+round=3 layout=SPLIT depth=600000 type=cancel share=0.375 timed_ns=21.5
+round=3 layout=SPLIT depth=600000 type=modify share=0.047 timed_ns=47.6
+round=3 layout=SPLIT depth=600000 type=take share=0.100 timed_ns=23.0
+round=3 layout=SPLIT depth=600000 fills=4638252
+round=3 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=0 ns_per_msg=22.282
+round=3 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=1 ns_per_msg=20.068
+round=3 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=2 ns_per_msg=20.203
+round=3 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=3 ns_per_msg=20.086
+round=3 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=4 ns_per_msg=20.038
+round=3 layout=SPLIT_SIDE depth=1000000 type=rest share=0.478 timed_ns=18.6
+round=3 layout=SPLIT_SIDE depth=1000000 type=cancel share=0.375 timed_ns=39.9
+round=3 layout=SPLIT_SIDE depth=1000000 type=modify share=0.047 timed_ns=76.0
+round=3 layout=SPLIT_SIDE depth=1000000 type=take share=0.100 timed_ns=27.9
+round=3 layout=SPLIT_SIDE depth=1000000 fills=6978090
+round=3 layout=FLAT depth=1000000 resting=932161 rep=0 ns_per_msg=21.569
+round=3 layout=FLAT depth=1000000 resting=932161 rep=1 ns_per_msg=20.631
+round=3 layout=FLAT depth=1000000 resting=932161 rep=2 ns_per_msg=20.347
+round=3 layout=FLAT depth=1000000 resting=932161 rep=3 ns_per_msg=21.639
+round=3 layout=FLAT depth=1000000 resting=932161 rep=4 ns_per_msg=20.411
+round=3 layout=FLAT depth=1000000 type=rest share=0.478 timed_ns=18.7
+round=3 layout=FLAT depth=1000000 type=cancel share=0.375 timed_ns=43.9
+round=3 layout=FLAT depth=1000000 type=modify share=0.047 timed_ns=50.0
+round=3 layout=FLAT depth=1000000 type=take share=0.100 timed_ns=29.6
+round=3 layout=FLAT depth=1000000 fills=6978090
+round=3 layout=SPLIT depth=1000000 resting=932161 rep=0 ns_per_msg=19.736
+round=3 layout=SPLIT depth=1000000 resting=932161 rep=1 ns_per_msg=21.599
+round=3 layout=SPLIT depth=1000000 resting=932161 rep=2 ns_per_msg=18.780
+round=3 layout=SPLIT depth=1000000 resting=932161 rep=3 ns_per_msg=17.353
+round=3 layout=SPLIT depth=1000000 resting=932161 rep=4 ns_per_msg=17.515
+round=3 layout=SPLIT depth=1000000 type=rest share=0.478 timed_ns=19.4
+round=3 layout=SPLIT depth=1000000 type=cancel share=0.375 timed_ns=29.8
+round=3 layout=SPLIT depth=1000000 type=modify share=0.047 timed_ns=73.0
+round=3 layout=SPLIT depth=1000000 type=take share=0.100 timed_ns=26.1
+round=3 layout=SPLIT depth=1000000 fills=6978090
+round=3 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=0 ns_per_msg=28.013
+round=3 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=1 ns_per_msg=24.417
+round=3 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=2 ns_per_msg=23.514
+round=3 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=3 ns_per_msg=23.653
+round=3 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=4 ns_per_msg=24.179
+round=3 layout=SPLIT_SIDE depth=1500000 type=rest share=0.480 timed_ns=18.8
+round=3 layout=SPLIT_SIDE depth=1500000 type=cancel share=0.373 timed_ns=52.6
+round=3 layout=SPLIT_SIDE depth=1500000 type=modify share=0.046 timed_ns=81.4
+round=3 layout=SPLIT_SIDE depth=1500000 type=take share=0.100 timed_ns=30.6
+round=3 layout=SPLIT_SIDE depth=1500000 fills=9903660
+round=3 layout=FLAT depth=1500000 resting=1396823 rep=0 ns_per_msg=24.843
+round=3 layout=FLAT depth=1500000 resting=1396823 rep=1 ns_per_msg=24.146
+round=3 layout=FLAT depth=1500000 resting=1396823 rep=2 ns_per_msg=25.824
+round=3 layout=FLAT depth=1500000 resting=1396823 rep=3 ns_per_msg=24.006
+round=3 layout=FLAT depth=1500000 resting=1396823 rep=4 ns_per_msg=23.788
+round=3 layout=FLAT depth=1500000 type=rest share=0.480 timed_ns=18.7
+round=3 layout=FLAT depth=1500000 type=cancel share=0.373 timed_ns=56.9
+round=3 layout=FLAT depth=1500000 type=modify share=0.046 timed_ns=65.0
+round=3 layout=FLAT depth=1500000 type=take share=0.100 timed_ns=32.6
+round=3 layout=FLAT depth=1500000 fills=9903660
+round=3 layout=SPLIT depth=1500000 resting=1396823 rep=0 ns_per_msg=27.854
+round=3 layout=SPLIT depth=1500000 resting=1396823 rep=1 ns_per_msg=21.898
+round=3 layout=SPLIT depth=1500000 resting=1396823 rep=2 ns_per_msg=21.593
+round=3 layout=SPLIT depth=1500000 resting=1396823 rep=3 ns_per_msg=21.945
+round=3 layout=SPLIT depth=1500000 resting=1396823 rep=4 ns_per_msg=21.698
+round=3 layout=SPLIT depth=1500000 type=rest share=0.480 timed_ns=18.7
+round=3 layout=SPLIT depth=1500000 type=cancel share=0.373 timed_ns=45.1
+round=3 layout=SPLIT depth=1500000 type=modify share=0.046 timed_ns=83.9
+round=3 layout=SPLIT depth=1500000 type=take share=0.100 timed_ns=28.0
+round=3 layout=SPLIT depth=1500000 fills=9903660
+round=3 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=0 ns_per_msg=29.361
+round=3 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=1 ns_per_msg=29.354
+round=3 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=2 ns_per_msg=27.310
+round=3 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=3 ns_per_msg=28.403
+round=3 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=4 ns_per_msg=27.752
+round=3 layout=SPLIT_SIDE depth=3000000 type=rest share=0.481 timed_ns=18.7
+round=3 layout=SPLIT_SIDE depth=3000000 type=cancel share=0.373 timed_ns=69.8
+round=3 layout=SPLIT_SIDE depth=3000000 type=modify share=0.046 timed_ns=89.3
+round=3 layout=SPLIT_SIDE depth=3000000 type=take share=0.100 timed_ns=32.2
+round=3 layout=SPLIT_SIDE depth=3000000 fills=18627180
+round=3 layout=FLAT depth=3000000 resting=2791428 rep=0 ns_per_msg=28.274
+round=3 layout=FLAT depth=3000000 resting=2791428 rep=1 ns_per_msg=27.719
+round=3 layout=FLAT depth=3000000 resting=2791428 rep=2 ns_per_msg=27.842
+round=3 layout=FLAT depth=3000000 resting=2791428 rep=3 ns_per_msg=27.816
+round=3 layout=FLAT depth=3000000 resting=2791428 rep=4 ns_per_msg=28.092
+round=3 layout=FLAT depth=3000000 type=rest share=0.481 timed_ns=19.1
+round=3 layout=FLAT depth=3000000 type=cancel share=0.373 timed_ns=73.5
+round=3 layout=FLAT depth=3000000 type=modify share=0.046 timed_ns=79.6
+round=3 layout=FLAT depth=3000000 type=take share=0.100 timed_ns=34.4
+round=3 layout=FLAT depth=3000000 fills=18627180
+round=3 layout=SPLIT depth=3000000 resting=2791428 rep=0 ns_per_msg=28.790
+round=3 layout=SPLIT depth=3000000 resting=2791428 rep=1 ns_per_msg=27.360
+round=3 layout=SPLIT depth=3000000 resting=2791428 rep=2 ns_per_msg=29.151
+round=3 layout=SPLIT depth=3000000 resting=2791428 rep=3 ns_per_msg=27.137
+round=3 layout=SPLIT depth=3000000 resting=2791428 rep=4 ns_per_msg=27.165
+round=3 layout=SPLIT depth=3000000 type=rest share=0.481 timed_ns=18.9
+round=3 layout=SPLIT depth=3000000 type=cancel share=0.373 timed_ns=65.2
+round=3 layout=SPLIT depth=3000000 type=modify share=0.046 timed_ns=88.7
+round=3 layout=SPLIT depth=3000000 type=take share=0.100 timed_ns=32.9
+round=3 layout=SPLIT depth=3000000 fills=18627180
+round=4 layout=FLAT depth=10000 resting=9566 rep=0 ns_per_msg=11.132
+round=4 layout=FLAT depth=10000 resting=9566 rep=1 ns_per_msg=11.068
+round=4 layout=FLAT depth=10000 resting=9566 rep=2 ns_per_msg=10.981
+round=4 layout=FLAT depth=10000 resting=9566 rep=3 ns_per_msg=10.662
+round=4 layout=FLAT depth=10000 resting=9566 rep=4 ns_per_msg=10.871
+round=4 layout=FLAT depth=10000 type=rest share=0.474 timed_ns=19.6
+round=4 layout=FLAT depth=10000 type=cancel share=0.378 timed_ns=18.6
+round=4 layout=FLAT depth=10000 type=modify share=0.047 timed_ns=19.2
+round=4 layout=FLAT depth=10000 type=take share=0.100 timed_ns=24.7
+round=4 layout=FLAT depth=10000 fills=1252320
+round=4 layout=SPLIT depth=10000 resting=9566 rep=0 ns_per_msg=11.511
+round=4 layout=SPLIT depth=10000 resting=9566 rep=1 ns_per_msg=10.692
+round=4 layout=SPLIT depth=10000 resting=9566 rep=2 ns_per_msg=10.936
+round=4 layout=SPLIT depth=10000 resting=9566 rep=3 ns_per_msg=10.986
+round=4 layout=SPLIT depth=10000 resting=9566 rep=4 ns_per_msg=10.506
+round=4 layout=SPLIT depth=10000 type=rest share=0.474 timed_ns=19.1
+round=4 layout=SPLIT depth=10000 type=cancel share=0.378 timed_ns=18.4
+round=4 layout=SPLIT depth=10000 type=modify share=0.047 timed_ns=18.7
+round=4 layout=SPLIT depth=10000 type=take share=0.100 timed_ns=22.5
+round=4 layout=SPLIT depth=10000 fills=1252320
+round=4 layout=SPLIT_SIDE depth=10000 resting=9566 rep=0 ns_per_msg=11.110
+round=4 layout=SPLIT_SIDE depth=10000 resting=9566 rep=1 ns_per_msg=10.567
+round=4 layout=SPLIT_SIDE depth=10000 resting=9566 rep=2 ns_per_msg=10.350
+round=4 layout=SPLIT_SIDE depth=10000 resting=9566 rep=3 ns_per_msg=10.858
+round=4 layout=SPLIT_SIDE depth=10000 resting=9566 rep=4 ns_per_msg=10.547
+round=4 layout=SPLIT_SIDE depth=10000 type=rest share=0.474 timed_ns=19.6
+round=4 layout=SPLIT_SIDE depth=10000 type=cancel share=0.378 timed_ns=18.3
+round=4 layout=SPLIT_SIDE depth=10000 type=modify share=0.047 timed_ns=19.4
+round=4 layout=SPLIT_SIDE depth=10000 type=take share=0.100 timed_ns=26.5
+round=4 layout=SPLIT_SIDE depth=10000 fills=1252320
+round=4 layout=FLAT depth=100000 resting=92826 rep=0 ns_per_msg=11.592
+round=4 layout=FLAT depth=100000 resting=92826 rep=1 ns_per_msg=10.875
+round=4 layout=FLAT depth=100000 resting=92826 rep=2 ns_per_msg=10.916
+round=4 layout=FLAT depth=100000 resting=92826 rep=3 ns_per_msg=10.776
+round=4 layout=FLAT depth=100000 resting=92826 rep=4 ns_per_msg=10.774
+round=4 layout=FLAT depth=100000 type=rest share=0.475 timed_ns=19.0
+round=4 layout=FLAT depth=100000 type=cancel share=0.377 timed_ns=18.4
+round=4 layout=FLAT depth=100000 type=modify share=0.047 timed_ns=19.0
+round=4 layout=FLAT depth=100000 type=take share=0.100 timed_ns=23.4
+round=4 layout=FLAT depth=100000 fills=1722978
+round=4 layout=SPLIT depth=100000 resting=92826 rep=0 ns_per_msg=11.482
+round=4 layout=SPLIT depth=100000 resting=92826 rep=1 ns_per_msg=11.002
+round=4 layout=SPLIT depth=100000 resting=92826 rep=2 ns_per_msg=11.002
+round=4 layout=SPLIT depth=100000 resting=92826 rep=3 ns_per_msg=10.971
+round=4 layout=SPLIT depth=100000 resting=92826 rep=4 ns_per_msg=10.875
+round=4 layout=SPLIT depth=100000 type=rest share=0.475 timed_ns=19.1
+round=4 layout=SPLIT depth=100000 type=cancel share=0.377 timed_ns=18.5
+round=4 layout=SPLIT depth=100000 type=modify share=0.047 timed_ns=20.5
+round=4 layout=SPLIT depth=100000 type=take share=0.100 timed_ns=22.5
+round=4 layout=SPLIT depth=100000 fills=1722978
+round=4 layout=SPLIT_SIDE depth=100000 resting=92826 rep=0 ns_per_msg=11.316
+round=4 layout=SPLIT_SIDE depth=100000 resting=92826 rep=1 ns_per_msg=10.535
+round=4 layout=SPLIT_SIDE depth=100000 resting=92826 rep=2 ns_per_msg=10.499
+round=4 layout=SPLIT_SIDE depth=100000 resting=92826 rep=3 ns_per_msg=10.482
+round=4 layout=SPLIT_SIDE depth=100000 resting=92826 rep=4 ns_per_msg=10.477
+round=4 layout=SPLIT_SIDE depth=100000 type=rest share=0.475 timed_ns=19.4
+round=4 layout=SPLIT_SIDE depth=100000 type=cancel share=0.377 timed_ns=18.4
+round=4 layout=SPLIT_SIDE depth=100000 type=modify share=0.047 timed_ns=19.7
+round=4 layout=SPLIT_SIDE depth=100000 type=take share=0.100 timed_ns=23.8
+round=4 layout=SPLIT_SIDE depth=100000 fills=1722978
+round=4 layout=FLAT depth=300000 resting=278801 rep=0 ns_per_msg=12.314
+round=4 layout=FLAT depth=300000 resting=278801 rep=1 ns_per_msg=11.423
+round=4 layout=FLAT depth=300000 resting=278801 rep=2 ns_per_msg=11.253
+round=4 layout=FLAT depth=300000 resting=278801 rep=3 ns_per_msg=11.467
+round=4 layout=FLAT depth=300000 resting=278801 rep=4 ns_per_msg=11.133
+round=4 layout=FLAT depth=300000 type=rest share=0.477 timed_ns=19.5
+round=4 layout=FLAT depth=300000 type=cancel share=0.376 timed_ns=29.6
+round=4 layout=FLAT depth=300000 type=modify share=0.047 timed_ns=34.0
+round=4 layout=FLAT depth=300000 type=take share=0.100 timed_ns=28.0
+round=4 layout=FLAT depth=300000 fills=2892030
+round=4 layout=SPLIT depth=300000 resting=278801 rep=0 ns_per_msg=15.550
+round=4 layout=SPLIT depth=300000 resting=278801 rep=1 ns_per_msg=12.264
+round=4 layout=SPLIT depth=300000 resting=278801 rep=2 ns_per_msg=11.008
+round=4 layout=SPLIT depth=300000 resting=278801 rep=3 ns_per_msg=11.344
+round=4 layout=SPLIT depth=300000 resting=278801 rep=4 ns_per_msg=11.360
+round=4 layout=SPLIT depth=300000 type=rest share=0.477 timed_ns=19.0
+round=4 layout=SPLIT depth=300000 type=cancel share=0.376 timed_ns=18.5
+round=4 layout=SPLIT depth=300000 type=modify share=0.047 timed_ns=22.4
+round=4 layout=SPLIT depth=300000 type=take share=0.100 timed_ns=22.2
+round=4 layout=SPLIT depth=300000 fills=2892030
+round=4 layout=SPLIT_SIDE depth=300000 resting=278801 rep=0 ns_per_msg=14.836
+round=4 layout=SPLIT_SIDE depth=300000 resting=278801 rep=1 ns_per_msg=12.711
+round=4 layout=SPLIT_SIDE depth=300000 resting=278801 rep=2 ns_per_msg=14.422
+round=4 layout=SPLIT_SIDE depth=300000 resting=278801 rep=3 ns_per_msg=11.348
+round=4 layout=SPLIT_SIDE depth=300000 resting=278801 rep=4 ns_per_msg=11.133
+round=4 layout=SPLIT_SIDE depth=300000 type=rest share=0.477 timed_ns=19.4
+round=4 layout=SPLIT_SIDE depth=300000 type=cancel share=0.376 timed_ns=19.2
+round=4 layout=SPLIT_SIDE depth=300000 type=modify share=0.047 timed_ns=24.8
+round=4 layout=SPLIT_SIDE depth=300000 type=take share=0.100 timed_ns=23.4
+round=4 layout=SPLIT_SIDE depth=300000 fills=2892030
+round=4 layout=FLAT depth=600000 resting=559839 rep=0 ns_per_msg=16.500
+round=4 layout=FLAT depth=600000 resting=559839 rep=1 ns_per_msg=14.921
+round=4 layout=FLAT depth=600000 resting=559839 rep=2 ns_per_msg=15.231
+round=4 layout=FLAT depth=600000 resting=559839 rep=3 ns_per_msg=14.895
+round=4 layout=FLAT depth=600000 resting=559839 rep=4 ns_per_msg=15.378
+round=4 layout=FLAT depth=600000 type=rest share=0.478 timed_ns=19.5
+round=4 layout=FLAT depth=600000 type=cancel share=0.375 timed_ns=29.7
+round=4 layout=FLAT depth=600000 type=modify share=0.047 timed_ns=33.9
+round=4 layout=FLAT depth=600000 type=take share=0.100 timed_ns=26.9
+round=4 layout=FLAT depth=600000 fills=4638252
+round=4 layout=SPLIT depth=600000 resting=559839 rep=0 ns_per_msg=14.012
+round=4 layout=SPLIT depth=600000 resting=559839 rep=1 ns_per_msg=14.012
+round=4 layout=SPLIT depth=600000 resting=559839 rep=2 ns_per_msg=12.916
+round=4 layout=SPLIT depth=600000 resting=559839 rep=3 ns_per_msg=12.842
+round=4 layout=SPLIT depth=600000 resting=559839 rep=4 ns_per_msg=13.146
+round=4 layout=SPLIT depth=600000 type=rest share=0.478 timed_ns=19.2
+round=4 layout=SPLIT depth=600000 type=cancel share=0.375 timed_ns=20.3
+round=4 layout=SPLIT depth=600000 type=modify share=0.047 timed_ns=42.8
+round=4 layout=SPLIT depth=600000 type=take share=0.100 timed_ns=22.7
+round=4 layout=SPLIT depth=600000 fills=4638252
+round=4 layout=SPLIT_SIDE depth=600000 resting=559839 rep=0 ns_per_msg=16.410
+round=4 layout=SPLIT_SIDE depth=600000 resting=559839 rep=1 ns_per_msg=16.050
+round=4 layout=SPLIT_SIDE depth=600000 resting=559839 rep=2 ns_per_msg=19.063
+round=4 layout=SPLIT_SIDE depth=600000 resting=559839 rep=3 ns_per_msg=18.577
+round=4 layout=SPLIT_SIDE depth=600000 resting=559839 rep=4 ns_per_msg=20.128
+round=4 layout=SPLIT_SIDE depth=600000 type=rest share=0.478 timed_ns=19.2
+round=4 layout=SPLIT_SIDE depth=600000 type=cancel share=0.375 timed_ns=36.7
+round=4 layout=SPLIT_SIDE depth=600000 type=modify share=0.047 timed_ns=69.3
+round=4 layout=SPLIT_SIDE depth=600000 type=take share=0.100 timed_ns=28.6
+round=4 layout=SPLIT_SIDE depth=600000 fills=4638252
+round=4 layout=FLAT depth=1000000 resting=932161 rep=0 ns_per_msg=28.992
+round=4 layout=FLAT depth=1000000 resting=932161 rep=1 ns_per_msg=24.070
+round=4 layout=FLAT depth=1000000 resting=932161 rep=2 ns_per_msg=24.572
+round=4 layout=FLAT depth=1000000 resting=932161 rep=3 ns_per_msg=21.383
+round=4 layout=FLAT depth=1000000 resting=932161 rep=4 ns_per_msg=21.081
+round=4 layout=FLAT depth=1000000 type=rest share=0.478 timed_ns=19.0
+round=4 layout=FLAT depth=1000000 type=cancel share=0.375 timed_ns=47.2
+round=4 layout=FLAT depth=1000000 type=modify share=0.047 timed_ns=54.3
+round=4 layout=FLAT depth=1000000 type=take share=0.100 timed_ns=30.8
+round=4 layout=FLAT depth=1000000 fills=6978090
+round=4 layout=SPLIT depth=1000000 resting=932161 rep=0 ns_per_msg=20.946
+round=4 layout=SPLIT depth=1000000 resting=932161 rep=1 ns_per_msg=25.424
+round=4 layout=SPLIT depth=1000000 resting=932161 rep=2 ns_per_msg=23.207
+round=4 layout=SPLIT depth=1000000 resting=932161 rep=3 ns_per_msg=23.394
+round=4 layout=SPLIT depth=1000000 resting=932161 rep=4 ns_per_msg=22.361
+round=4 layout=SPLIT depth=1000000 type=rest share=0.478 timed_ns=19.6
+round=4 layout=SPLIT depth=1000000 type=cancel share=0.375 timed_ns=43.6
+round=4 layout=SPLIT depth=1000000 type=modify share=0.047 timed_ns=82.8
+round=4 layout=SPLIT depth=1000000 type=take share=0.100 timed_ns=31.5
+round=4 layout=SPLIT depth=1000000 fills=6978090
+round=4 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=0 ns_per_msg=24.158
+round=4 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=1 ns_per_msg=21.702
+round=4 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=2 ns_per_msg=21.893
+round=4 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=3 ns_per_msg=19.848
+round=4 layout=SPLIT_SIDE depth=1000000 resting=932161 rep=4 ns_per_msg=20.049
+round=4 layout=SPLIT_SIDE depth=1000000 type=rest share=0.478 timed_ns=18.9
+round=4 layout=SPLIT_SIDE depth=1000000 type=cancel share=0.375 timed_ns=36.9
+round=4 layout=SPLIT_SIDE depth=1000000 type=modify share=0.047 timed_ns=73.2
+round=4 layout=SPLIT_SIDE depth=1000000 type=take share=0.100 timed_ns=28.8
+round=4 layout=SPLIT_SIDE depth=1000000 fills=6978090
+round=4 layout=FLAT depth=1500000 resting=1396823 rep=0 ns_per_msg=26.956
+round=4 layout=FLAT depth=1500000 resting=1396823 rep=1 ns_per_msg=25.226
+round=4 layout=FLAT depth=1500000 resting=1396823 rep=2 ns_per_msg=23.775
+round=4 layout=FLAT depth=1500000 resting=1396823 rep=3 ns_per_msg=24.548
+round=4 layout=FLAT depth=1500000 resting=1396823 rep=4 ns_per_msg=23.855
+round=4 layout=FLAT depth=1500000 type=rest share=0.480 timed_ns=18.7
+round=4 layout=FLAT depth=1500000 type=cancel share=0.373 timed_ns=55.6
+round=4 layout=FLAT depth=1500000 type=modify share=0.046 timed_ns=63.1
+round=4 layout=FLAT depth=1500000 type=take share=0.100 timed_ns=32.0
+round=4 layout=FLAT depth=1500000 fills=9903660
+round=4 layout=SPLIT depth=1500000 resting=1396823 rep=0 ns_per_msg=23.566
+round=4 layout=SPLIT depth=1500000 resting=1396823 rep=1 ns_per_msg=24.220
+round=4 layout=SPLIT depth=1500000 resting=1396823 rep=2 ns_per_msg=24.246
+round=4 layout=SPLIT depth=1500000 resting=1396823 rep=3 ns_per_msg=21.891
+round=4 layout=SPLIT depth=1500000 resting=1396823 rep=4 ns_per_msg=22.597
+round=4 layout=SPLIT depth=1500000 type=rest share=0.480 timed_ns=18.6
+round=4 layout=SPLIT depth=1500000 type=cancel share=0.373 timed_ns=45.3
+round=4 layout=SPLIT depth=1500000 type=modify share=0.046 timed_ns=84.8
+round=4 layout=SPLIT depth=1500000 type=take share=0.100 timed_ns=27.9
+round=4 layout=SPLIT depth=1500000 fills=9903660
+round=4 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=0 ns_per_msg=25.294
+round=4 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=1 ns_per_msg=23.976
+round=4 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=2 ns_per_msg=23.753
+round=4 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=3 ns_per_msg=24.718
+round=4 layout=SPLIT_SIDE depth=1500000 resting=1396823 rep=4 ns_per_msg=25.492
+round=4 layout=SPLIT_SIDE depth=1500000 type=rest share=0.480 timed_ns=18.5
+round=4 layout=SPLIT_SIDE depth=1500000 type=cancel share=0.373 timed_ns=52.0
+round=4 layout=SPLIT_SIDE depth=1500000 type=modify share=0.046 timed_ns=82.3
+round=4 layout=SPLIT_SIDE depth=1500000 type=take share=0.100 timed_ns=30.0
+round=4 layout=SPLIT_SIDE depth=1500000 fills=9903660
+round=4 layout=FLAT depth=3000000 resting=2791428 rep=0 ns_per_msg=27.563
+round=4 layout=FLAT depth=3000000 resting=2791428 rep=1 ns_per_msg=27.806
+round=4 layout=FLAT depth=3000000 resting=2791428 rep=2 ns_per_msg=33.700
+round=4 layout=FLAT depth=3000000 resting=2791428 rep=3 ns_per_msg=27.507
+round=4 layout=FLAT depth=3000000 resting=2791428 rep=4 ns_per_msg=27.442
+round=4 layout=FLAT depth=3000000 type=rest share=0.481 timed_ns=18.5
+round=4 layout=FLAT depth=3000000 type=cancel share=0.373 timed_ns=71.4
+round=4 layout=FLAT depth=3000000 type=modify share=0.046 timed_ns=78.4
+round=4 layout=FLAT depth=3000000 type=take share=0.100 timed_ns=33.9
+round=4 layout=FLAT depth=3000000 fills=18627180
+round=4 layout=SPLIT depth=3000000 resting=2791428 rep=0 ns_per_msg=25.899
+round=4 layout=SPLIT depth=3000000 resting=2791428 rep=1 ns_per_msg=27.560
+round=4 layout=SPLIT depth=3000000 resting=2791428 rep=2 ns_per_msg=25.846
+round=4 layout=SPLIT depth=3000000 resting=2791428 rep=3 ns_per_msg=25.711
+round=4 layout=SPLIT depth=3000000 resting=2791428 rep=4 ns_per_msg=26.286
+round=4 layout=SPLIT depth=3000000 type=rest share=0.481 timed_ns=18.6
+round=4 layout=SPLIT depth=3000000 type=cancel share=0.373 timed_ns=59.8
+round=4 layout=SPLIT depth=3000000 type=modify share=0.046 timed_ns=85.3
+round=4 layout=SPLIT depth=3000000 type=take share=0.100 timed_ns=31.5
+round=4 layout=SPLIT depth=3000000 fills=18627180
+round=4 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=0 ns_per_msg=30.660
+round=4 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=1 ns_per_msg=26.116
+round=4 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=2 ns_per_msg=26.414
+round=4 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=3 ns_per_msg=26.037
+round=4 layout=SPLIT_SIDE depth=3000000 resting=2791428 rep=4 ns_per_msg=26.109
+round=4 layout=SPLIT_SIDE depth=3000000 type=rest share=0.481 timed_ns=18.5
+round=4 layout=SPLIT_SIDE depth=3000000 type=cancel share=0.373 timed_ns=64.2
+round=4 layout=SPLIT_SIDE depth=3000000 type=modify share=0.046 timed_ns=84.4
+round=4 layout=SPLIT_SIDE depth=3000000 type=take share=0.100 timed_ns=31.9
+round=4 layout=SPLIT_SIDE depth=3000000 fills=18627180
