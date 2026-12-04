@@ -191,7 +191,7 @@ Notes:
 - **Not every change helps.** Shrinking the order node from 48 to 40 bytes (step 7a) made no
   measurable difference.
 - **Node size counts most once the nodes outgrow L2.** Splitting the node into a 24-byte part
-  for matching and a second array for the rest (`<hash>` on `feat/hot-cold-split`, not merged,
+  for matching and a second array for the rest (`8b09eb5` on `feat/hot-cold-split`, not merged,
   raw results in its `results/`) was about 2% slower on `BM_Replay`'s 9,400 orders, which fit
   in the 16 MB L2 either way. At a million orders it was 15% faster, but modifies, which read
   the second array, got 20 ns slower. Step 18 dropped `original` instead, which nothing read,
