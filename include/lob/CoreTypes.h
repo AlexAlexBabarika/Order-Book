@@ -70,6 +70,41 @@ struct Level {
 };
 static_assert(sizeof(Level) == 32);
 
+// EXPERIMENT (hot/cold split). LOB_LAYOUT_SPLIT keeps in OrderNode only the five fields a fill
+// reads and moves original, side and tif to OrderCold, a parallel array indexed by slot.
+// LOB_LAYOUT_SPLIT_SIDE is the same but keeps side hot, since cancel reads it too. Neither is
+// defined in the normal build, which keeps the 40-byte node below
+#if defined(LOB_LAYOUT_SPLIT)
+struct OrderNode {
+    Qty remaining;
+    std::uint32_t generation = 0;
+    Slot prev = NIL;
+    Slot next = NIL;
+    LevelSlot level = NIL;
+};
+static_assert(sizeof(OrderNode) == 24);
+struct OrderCold {
+    Qty original;
+    Side side;
+    Tif tif;
+};
+static_assert(sizeof(OrderCold) == 16);
+#elif defined(LOB_LAYOUT_SPLIT_SIDE)
+struct OrderNode {
+    Qty remaining;
+    std::uint32_t generation = 0;
+    Slot prev = NIL;
+    Slot next = NIL;
+    LevelSlot level = NIL;
+    Side side;
+};
+static_assert(sizeof(OrderNode) == 32);
+struct OrderCold {
+    Qty original;
+    Tif tif;
+};
+static_assert(sizeof(OrderCold) == 16);
+#else
 // Matching reads the fields before original on every fill
 struct OrderNode {
     Qty remaining;
@@ -84,6 +119,7 @@ struct OrderNode {
     Tif tif;
 };
 static_assert(sizeof(OrderNode) == 40);
+#endif
 
 std::string formatRawPrice(Price price);
 

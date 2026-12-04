@@ -23,6 +23,9 @@ PriceBand bid_key_band(const PriceBand band) { return {.lo = 1 - band.hi, .hi = 
 // one side never has more levels than the whole book has orders
 OrderBook::OrderBook(const std::uint32_t max_orders, const PriceBand band)
     : order_pool(max_orders + 1),
+#if defined(LOB_LAYOUT_SPLIT) || defined(LOB_LAYOUT_SPLIT_SIDE)
+      order_cold(max_orders + 1),
+#endif
       level_pool(max_orders),
       band(band),
       levels{PriceLevels(bid_key_band(band), max_orders), PriceLevels(band, max_orders)},
@@ -87,10 +90,10 @@ OrderBook::Amended OrderBook::amend(const OrderId id, const Price newPrice, cons
 Order OrderBook::replacement(const Slot slot, const Price newPrice, const Qty newQty) const {
     const OrderNode& node = order_pool[slot];
     return {.price = newPrice,
-            .original = node.original - node.remaining + newQty,
+            .original = cold(slot).original - node.remaining + newQty,
             .remaining = newQty,
-            .side = node.side,
-            .tif = node.tif};
+            .side = side_of(slot),
+            .tif = cold(slot).tif};
 }
 
 bool OrderBook::shrink_in_place(const Slot slot, const Price newPrice, const Qty newQty) {
@@ -100,7 +103,7 @@ bool OrderBook::shrink_in_place(const Slot slot, const Price newPrice, const Qty
         return false;
     }
     level.total -= node.remaining - newQty;
-    node.original -= node.remaining - newQty;
+    cold(slot).original -= node.remaining - newQty;
     node.remaining = newQty;
     return true;
 }
@@ -134,7 +137,7 @@ std::optional<Price> OrderBook::spread() const {
 void OrderBook::end_session() {
     for (Slot slot = 0; slot < order_pool.capacity(); ++slot) {
         const OrderNode& node = order_pool[slot];
-        if (node.generation % 2 == 1 && node.tif == Tif::Day) {
+        if (node.generation % 2 == 1 && cold(slot).tif == Tif::Day) {
             erase_order(slot);
         }
     }
@@ -211,9 +214,9 @@ void OrderBook::close_slot(const Slot slot) {
 void OrderBook::rest(const Slot slot, const Order& order) {
     OrderNode& node = order_pool[slot];
     node.remaining = order.remaining;
-    node.original = order.original;
-    node.side = order.side;
-    node.tif = order.tif;
+    cold(slot).original = order.original;
+    side_of(slot) = order.side;
+    cold(slot).tif = order.tif;
     link_back(level_for(order.side, order.price), slot);
     ++resting_orders;
 }

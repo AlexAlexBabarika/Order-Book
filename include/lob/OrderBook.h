@@ -65,6 +65,10 @@ class OrderBook {
     // The pool holds one slot more than max_orders, so submit always has a slot for the
     // incoming order while it matches, even when the book is full
     OrderPool order_pool;
+#if defined(LOB_LAYOUT_SPLIT) || defined(LOB_LAYOUT_SPLIT_SIDE)
+    // EXPERIMENT: the fields matching doesn't read, indexed by slot like order_pool
+    std::vector<OrderCold> order_cold;
+#endif
     LevelPool level_pool;
     PriceBand band;
     // Bids, then asks. Indexing by side, not branching on it, matters because sides are
@@ -96,6 +100,22 @@ class OrderBook {
         return (static_cast<OrderId>(generation) << 32) | slot;
     }
     OrderId id_of(const Slot slot) const { return make_id(slot, order_pool[slot].generation); }
+
+    // EXPERIMENT: where original, tif and side live depends on the layout
+#if defined(LOB_LAYOUT_SPLIT) || defined(LOB_LAYOUT_SPLIT_SIDE)
+    OrderCold& cold(const Slot slot) { return order_cold[slot]; }
+    const OrderCold& cold(const Slot slot) const { return order_cold[slot]; }
+#else
+    OrderNode& cold(const Slot slot) { return order_pool[slot]; }
+    const OrderNode& cold(const Slot slot) const { return order_pool[slot]; }
+#endif
+#if defined(LOB_LAYOUT_SPLIT)
+    Side& side_of(const Slot slot) { return order_cold[slot].side; }
+    Side side_of(const Slot slot) const { return order_cold[slot].side; }
+#else
+    Side& side_of(const Slot slot) { return order_pool[slot].side; }
+    Side side_of(const Slot slot) const { return order_pool[slot].side; }
+#endif
     // NIL unless the id belongs to an order in the book
     Slot find(OrderId id) const;
     bool full() const { return resting_orders == max_orders; }
@@ -108,7 +128,7 @@ class OrderBook {
     // around the call (step 15)
     [[gnu::always_inline]] void take_off_book(const Slot slot) {
         unlink(slot);
-        erase_if_empty(order_pool[slot].level, order_pool[slot].side);
+        erase_if_empty(order_pool[slot].level, side_of(slot));
         --resting_orders;
     }
     void erase_order(Slot slot);

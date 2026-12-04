@@ -55,6 +55,16 @@ add_library(lob src/OrderBook.cpp src/lob_version.cpp src/CoreTypes.cpp)
 target_compile_features(lob PUBLIC cxx_std_20)
 target_include_directories(lob PUBLIC include)
 
+# EXPERIMENT: the order node's layout. FLAT is the normal 40-byte node
+set(LOB_LAYOUT FLAT CACHE STRING "Order node layout: FLAT, SPLIT or SPLIT_SIDE")
+if(LOB_LAYOUT STREQUAL "SPLIT")
+  target_compile_definitions(lob PUBLIC LOB_LAYOUT_SPLIT)
+elseif(LOB_LAYOUT STREQUAL "SPLIT_SIDE")
+  target_compile_definitions(lob PUBLIC LOB_LAYOUT_SPLIT_SIDE)
+elseif(NOT LOB_LAYOUT STREQUAL "FLAT")
+  message(FATAL_ERROR "LOB_LAYOUT must be FLAT, SPLIT or SPLIT_SIDE, not ${LOB_LAYOUT}")
+endif()
+
 option(LOB_PRICE_LADDER "Hold price levels in PriceLadder, not PriceArray" OFF)
 if(LOB_PRICE_LADDER)
   target_compile_definitions(lob PUBLIC LOB_PRICE_LADDER)
@@ -87,11 +97,15 @@ add_test(NAME NoAllocationAfterWarmUp COMMAND lob_no_alloc_test)
 add_executable(lob_bench bench/order_book_bench.cpp)
 target_link_libraries(lob_bench PRIVATE lob_workload benchmark::benchmark_main)
 
+# EXPERIMENT: the replay on a book of any depth, timed with one clock read around the loop
+add_executable(lob_depth_bench bench/depth_bench.cpp)
+target_link_libraries(lob_depth_bench PRIVATE lob_workload)
+
 # With LTO, Apple's linker compiles the bitcode into temporary objects and deletes them after
 # the link, and their debug info goes with them, so dsymutil and atos can't see the book's
 # code. Keep them, one path per executable: ThinLTO writes a folder of objects there
 if(APPLE AND NOT LOB_LTO STREQUAL "OFF")
-  foreach(exe lob_app lob_tests lob_no_alloc_test lob_bench)
+  foreach(exe lob_app lob_tests lob_no_alloc_test lob_bench lob_depth_bench)
     target_link_options(${exe} PRIVATE
       "LINKER:-object_path_lto,${CMAKE_CURRENT_BINARY_DIR}/lto-${LOB_LTO}-${exe}")
   endforeach()

@@ -17,7 +17,8 @@ struct LiveOrder {
 
 class Generator {
    public:
-    explicit Generator(std::uint64_t seed) : rng(seed) {}
+    Generator(std::uint64_t seed, std::size_t target_depth, std::uint32_t max_orders)
+        : rng(seed), target_depth(target_depth), depth{0, target_depth - 1}, scratch(max_orders) {}
 
     Message next() {
         const int roll = percent(rng);
@@ -25,7 +26,7 @@ class Generator {
             return take();
         }
         if (roll < 55) {
-            return scratch.size() < TARGET_DEPTH ? rest() : cancel();
+            return scratch.size() < target_depth ? rest() : cancel();
         }
 
         if (depth(rng) >= scratch.size()) {
@@ -36,8 +37,9 @@ class Generator {
 
    private:
     std::mt19937_64 rng;
+    std::size_t target_depth;
     std::uniform_int_distribution<int> percent{0, 99};
-    std::uniform_int_distribution<std::size_t> depth{0, TARGET_DEPTH - 1};
+    std::uniform_int_distribution<std::size_t> depth;
     std::bernoulli_distribution coin;
     std::geometric_distribution<Price> offset{0.15};
     std::uniform_int_distribution<Qty> qty{1, 100};
@@ -115,7 +117,12 @@ class Generator {
 }  // namespace
 
 std::vector<Message> make_workload(const std::size_t count, const std::uint64_t seed) {
-    Generator generator(seed);
+    return make_workload(count, seed, TARGET_DEPTH, OrderBook::DEFAULT_MAX_ORDERS);
+}
+
+std::vector<Message> make_workload(const std::size_t count, const std::uint64_t seed,
+                                   const std::size_t target_depth, const std::uint32_t max_orders) {
+    Generator generator(seed, target_depth, max_orders);
     std::vector<Message> messages;
     messages.reserve(count);
     for (std::size_t i = 0; i < count; ++i) {
