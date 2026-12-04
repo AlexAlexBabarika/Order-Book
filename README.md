@@ -192,7 +192,7 @@ Notes:
   measurable difference.
 - **Which layout wins depends on the book's size.** Splitting the node into a 24-byte part
   for matching and a second array for the rest (`8b09eb5` on `feat/hot-cold-split`, not merged,
-  raw results in its `results/`) was 1.4 to 1.6% slower on `BM_Replay`'s 9,400 orders in two
+  raw results in its `results/`) was 1.5 to 1.7% slower on `BM_Replay`'s 9,400 orders in two
   runs, and faster on deeper books: 5 to 15% at 1 and 1.5 million orders and 2.5 to 6% at
   3 million. Modifies, which read the second array, got 20 to 26 ns slower. Step 18 dropped
   `original` instead, which nothing used, for a 32-byte node in one array: 3.2% faster on
